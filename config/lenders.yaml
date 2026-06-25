@@ -1,0 +1,84 @@
+# MCA / small-business lenders from client list.
+# Each entry has display name + search patterns for UCC secured-party matching.
+# Patterns are matched case-insensitively against sec_party_nm_bus.
+
+lenders:
+  - name: On Deck
+    patterns:
+      - "ON DECK"
+      - "ONDECK"
+
+  - name: Headway
+    patterns:
+      - "HEADWAY CAPITAL"
+      - "HEADWAY"
+
+  - name: Libertas
+    patterns:
+      - "LIBERTAS FUNDING"
+      - "LIBERTAS"
+
+  - name: Wall
+    patterns:
+      - "WALL FUNDING"
+      - "WALL CAPITAL"
+
+  - name: Bizfund
+    patterns:
+      - "BIZFUND"
+      - "BIZ FUND"
+
+  - name: Byzfund
+    patterns:
+      - "BYZFUND"
+      - "BYZ FUND"
+
+  - name: Forward Financing
+    patterns:
+      - "FORWARD FINANCING"
+
+  - name: Everest Business Funding
+    patterns:
+      - "EVEREST BUSINESS"
+      - "EVEREST FUNDING"
+
+  - name: Pirs
+    patterns:
+      - "PIRS CAPITAL"
+      - "PIRS FUNDING"
+
+  - name: Fora Financial
+    patterns:
+      - "FORA FINANCIAL"
+
+  - name: Idea
+    patterns:
+      - "IDEA FINANCIAL"
+      - "IDEA FUNDING"
+
+  - name: Fox Funding
+    patterns:
+      - "FOX FUNDING"
+      - "FOX BUSINESS FUNDING"
+
+  - name: Square
+    patterns:
+      - "SQUARE CAPITAL"
+      - "BLOCK INC"  # Square Capital parent
+
+  - name: Unique Funding
+    patterns:
+      - "UNIQUE FUNDING"
+
+  - name: Mulligan
+    patterns:
+      - "MULLIGAN FUNDING"
+      - "MULLIGAN LOAN"
+
+  - name: Lendio
+    patterns:
+      - "LENDIO"
+
+  - name: Credibly
+    patterns:
+      - "CREDIBLY"

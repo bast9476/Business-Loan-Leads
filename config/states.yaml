@@ -1,0 +1,70 @@
+# UCC lead sources by state.
+#
+# There is NO free single API for all US UCC data. Each state runs its own filing
+# system. We add states one at a time (same pattern as CT / FL / CO).
+# Paid nationwide options: D&B Direct, Ficoso, LexisNexis, Wolters Kluwer iLien.
+
+nationwide:
+  free_single_step_api: false
+  expansion_strategy: state_by_state
+
+states:
+  CT:
+    status: active
+    source: socrata
+    base_url: https://data.ct.gov
+  FL:
+    status: active
+    source: florida_daily_csv
+  CO:
+    status: active
+    source: socrata
+    base_url: https://data.colorado.gov
+  AL: { status: planned }
+  AK: { status: planned }
+  AZ: { status: planned }
+  AR: { status: planned }
+  CA: { status: planned, note: "SOS bulk / paid access" }
+  DE: { status: planned }
+  GA: { status: planned, note: "County-level filings in parts of state" }
+  HI: { status: planned }
+  ID: { status: planned }
+  IL: { status: planned }
+  IN: { status: planned }
+  IA: { status: planned }
+  KS: { status: planned }
+  KY: { status: planned, note: "Paid bulk subscription" }
+  LA: { status: planned }
+  ME: { status: planned, note: "Paid bulk data" }
+  MD: { status: planned }
+  MA: { status: planned }
+  MI: { status: planned }
+  MN: { status: planned }
+  MS: { status: planned }
+  MO: { status: planned }
+  MT: { status: planned }
+  NE: { status: planned }
+  NV: { status: planned }
+  NH: { status: planned }
+  NJ: { status: planned }
+  NM: { status: planned }
+  NY: { status: blocked, note: "Public secured-party search unusable without paid DOS feed" }
+  NC: { status: planned }
+  ND: { status: planned }
+  OH: { status: planned }
+  OK: { status: planned }
+  OR: { status: planned }
+  PA: { status: planned }
+  RI: { status: planned }
+  SC: { status: planned }
+  SD: { status: planned }
+  TN: { status: planned }
+  TX: { status: planned, note: "SOS paid bulk JSON ~$65/day" }
+  UT: { status: planned }
+  VT: { status: planned }
+  VA: { status: planned }
+  WA: { status: planned }
+  WV: { status: planned }
+  WI: { status: planned }
+  WY: { status: planned }
+  DC: { status: planned }

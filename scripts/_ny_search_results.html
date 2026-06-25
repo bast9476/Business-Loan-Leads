@@ -1,0 +1,1669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="chrome=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+    <meta id="viewport" name="viewport" content="user-scalable=0, width=device-width, height=device-height, initial-scale=0.5, maximum-scale=0.5" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=8,9,10,11">
+    <link href="/bundles/css?v=9E3zkUIJ18zjnsm4NjOVNHcUYzjiAsMmhAjf0wwHK401" rel="stylesheet"/>
+
+    <script src="/bundles/js?v=xEOoIXy-6pZPFP9e0M_8gNzLxbqWtmG5NRkPzCAuhdk1"></script>
+
+    <script src="/bundles/shared/tinymcebundle?v=ZRyr35Wmx9B9E-1e9eJMY2wF3CGIHu6nyzu62p5_huo1"></script>
+
+    <script src="/bundles/shared/UCC?v=by4JrbJivpULVrd1VCqPjbZHixjLGAq0Yqakh6JVF3U1"></script>
+
+    <link href="/bundles/onlineWorkflows/css?v=jugARFiUHo4LUAkU5cpV9jBO2lUlf0apUJkbO29-eGo1" rel="stylesheet"/>
+
+    <script src="/bundles/Shared?v=MoijlyC-hLT2przFMWxSOPjbQ1lownsnMBLEwRURX441"></script>
+
+    <script src="/bundles/gcrConstant?v=FBrrfWqiHw0Dwf_JZ_4Oy8VLaXzzhOwgsjPKz3B7Ae01"></script>
+
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" />
+    <title>Cenuity Online</title>
+
+
+    <style>
+
+        .navbar-toggle {
+            position: fixed;
+            float: right;
+            padding: 0px 10px;
+            margin-top: 0px;
+            margin-right: 0px !important;
+            margin-bottom: 8px;
+            background-color: transparent;
+            background-image: none;
+            border: 1px solid transparent;
+            border-radius: 0px;
+            z-index: 9999 !important;
+        }
+
+        .table thead {
+            background-color: #433064;
+            color: #ffffff;
+            font-weight: bold;
+        }
+    </style>
+
+    <style type="text/css">
+        .ui-widget-header {
+            background: #043252 !important;
+            color: white !important;
+            font-weight: bold !important;
+        }
+
+        .ui-dialog-titlebar-close {
+            width: 23px !important;
+        }
+    </style>
+
+</head>
+
+
+<body class="bodybg2 sidebar-mini">
+    <div class="white">
+        <!-- Main Header -->
+        
+
+        <!-- Header Navbar -->
+        <nav class=" navbar-static-top" role="navigation">
+
+            <!-- Sidebar toggle button-->
+            <!--<div class="col-md-6 col-sm-6 col-xs-8 nopad-left">
+            <a href="#" class="sidebar-toggle hidden-sm hidden-md hidden-lg navbar-toggle collapsed" ; type="button" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+                <span class="sr-only">Toggle navigation</span>
+            </a>-->
+            
+            <!--</div>-->
+            <!-- Navbar Right Menu -->
+            
+        </nav>
+        
+            <nav class="navbar navbar-default navbar-fixed-top nav_background" style="padding-bottom: 98px">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="col-lg-2">
+                                <div class="navbar-header">
+                                    <a class="navbar-brand" href="https://ucc-efiling.dos.ny.gov/" style="padding: 0px; margin-left: -25px; background-color: transparent !important;">
+                                        <img alt="Brand" style="height: 81px; max-height: 81px; min-height: 81px;position:relative;z-index:999;" src="/Themes/Images/New_York_State_Logo.png">
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-lg-10">
+                                <div style="">
+                                    <div id="navbar" class="navbar-collapse collapse">
+                                        <ul id="movenav" class="nav navbar-nav"></ul>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+        <!-- Content Wrapper. Contains page content -->
+        <div class="" style="width:unset; padding-top:20px;">
+            <section class="content">
+                
+
+<script>
+	var enableRequiredFields = true;
+    var showLienNumberRadioButton = false;
+</script>
+<script src="/Scripts/gcr-acc-bsd-scripts/UCCSearch/gcr.acc.bsd.uccsearch.js"></script>
+<script src="/Scripts/gcr-acc-bsd-scripts/UCCSearch/DateValidation.js"></script>
+<script>
+	var uccSearchVM = {};
+	var uccGrid = new XHtmlGrid();
+	$(function () {
+		var urls = {
+			GetSearchData: '/OnlineUCCSearch/OnlineUCCSearch'
+		}
+		var elements = {
+			SearchResults: "UCCSearchResult"
+		}
+		
+        uccSearchVM = new gcr.acc.bsd.uccsearch.loadViewModel(urls, elements, enableRequiredFields, showLienNumberRadioButton);
+	});
+</script>
+
+<form action="/OnlineUCCSearch/OnlineUCCSearch" id="frm_UCCSearch" method="post">
+
+<div class="panel panel-primary">
+    <div class="panel-heading">
+        <label class="" id="UCCSearch_UCCSearch_lblUCCSearch">Lien Search</label>
+    </div>
+    <div id="tblMain" class="panel-body">
+        <div id="tblSearch">
+            <div id="LienSearch" width="100%" class="panel panel-primary">
+                <div class="panel-heading form-group">I would like to Search By:</div>
+                
+                <div class="row form-group">
+                    <div class="col-sm-2 col-lg-2 col-md-2 label-side">
+                        <span><label class="" id="UCCSearch_UCCSearch_lblselectType">Select One</label>:</span>
+                    </div>
+                    <div class="col-sm-2 col-md-2 col-lg-5">
+                            <input type="radio" id="rdbFilingNo" name="rdbType" data-value="FilingNo" value="FilingNo" checked="checked" onclick="uccSearchVM.RadioButtonClick(this.value);" />
+                        <label for="rdbFilingNo" id="lblFilingNo">Filing Number</label>
+                        <input type="radio" id="rdbDebtor" name="rdbType" data-value="DebtorName" value="DebtorName" onclick="uccSearchVM.RadioButtonClick(this.value);" />
+                        <label for="rdbDebtor" id="lblDebtor">Debtor Name</label>
+                        
+                    </div>
+                </div>
+                    <div id="trFilingNo" class="row form-group">
+                        <div class="col-sm-2 col-lg-2 col-md-2 label-side">
+                            <span><label class="" for="UCCSearch_UCCSearch_txtFilingNo" id="UCCSearch_UCCSearch_lblFilingNo">Filing Number</label>:<em class="adaRed">*</em></span>
+                        </div>
+                        <div class="col-sm-3 col-md-3 col-lg-3">
+                            <input aria-labelledby="UCCSearch_UCCSearch_lblFilingNo" class="form-control" id="UCCSearch_UCCSearch_txtFilingNo" maxlength="20" name="UCCSearch_UCCSearch_txtFilingNo" onkeypress="return validateonlynumbers(event);" type="text"></input>
+                        </div>
+                    </div>
+            <div id="trDebtor" style="display:none">
+                <div class="row form-group">
+                    <div class="col-sm-2 col-lg-2 col-md-2 label-side">
+                        <span><label class="" id="UCCSearch_UCCSearch_lblSearchLogic">Select Search Logic</label>:</span>&nbsp;&nbsp;
+                    </div>
+                    <div class="col-sm-3 col-md-3 col-lg-3">
+                        <select id='ddlSearchLogic' name='ddlSearchLogic' class='form-control' aria-labelledby='UCCSearch_UCCSearch_lblSearchLogic'  ><option  value="SD" >Standard</option><option  value="SW" >Starts with</option><option  value="EM" >Exact Match</option><option  value="CAWIO" >Contains All words - In Order</option></select>
+                    </div>
+                </div>
+                <div class="row form-group">
+                    <div class="col-sm-2 col-lg-2 col-md-2 label-side">
+                    </div>
+                    <div class="col-sm-3 col-md-3 col-lg-3">
+                        <input type="radio" id="rdbIndividual" name="rdbDebtorType" value="Individual" checked="checked" onclick="DebtorTypeClick(this.value);" />
+                        <label for="rdbIndividual" id="lblIndividual">Individual</label>
+                        <input type="radio" id="rdbOrg" name="rdbDebtorType" value="Organization" onclick="DebtorTypeClick(this.value);" />
+                        <label for="rdbOrg" id="lblOrg">Organization</label>
+                    </div>
+                </div>
+
+
+                <div class="row form-group trOrganization" style="display:none">
+                    <div class="col-sm-2 col-lg-2 col-md-2 label-side">
+                        <span><label class="" id="UCCSearch_UCCSearch_lblOrg">Organization Name</label>:<em class="adaRed">*</em></span>
+                    </div>
+                    <div class="col-sm-3 col-md-3 col-lg-3">
+                        <input aria-labelledby="UCCSearch_UCCSearch_lblOrg" class="form-control" id="UCCSearch_UCCSerach_txtOrgName" name="UCCSearch_UCCSerach_txtOrgName" size="30" type="text"></input>
+                    </div>
+                    <div class="col-sm-2 col-lg-2 col-md-2 label-side">
+                        <span><label class="" for="UCCSearch_UCCSerach_txtOrgID" id="UCCSearch_UCCSearch_lblOrgID">Organization ID</label>:</span>
+                    </div>
+                    <div class="col-sm-3 col-md-3 col-lg-3">
+                        <input class="form-control" id="UCCSearch_UCCSerach_txtOrgID" name="UCCSearch_UCCSerach_txtOrgID" size="30" type="text"></input>
+                    </div>
+                </div>
+
+                <div class="row form-group trOrganization" style="display:none">
+                    <div class="col-sm-2 col-lg-2 col-md-2 label-side">
+                        <span><label class="" for="UCCSearch_UCCSerach_selectOrgType" id="UCCSearch_UCCSearch_lblOrgType">Organization Type</label>:</span>
+                    </div>
+                    <div class="col-sm-3 col-md-3 col-lg-3">
+                        
+                        
+
+                        <select arialabel="Organization Type" class="form-control" id="UCCSearch_UCCSerach_selectOrgType" name="UCCSearch_UCCSerach_selectOrgType"><option selected="selected" value="">-- Select --</option>
+<option value="1">Limited Liability Company</option>
+<option value="2">Corporation</option>
+<option value="5">General Partnership</option>
+<option value="6">Trust</option>
+<option value="7">Limited Partnership</option>
+<option value="12">Limited Liability Limited Partnership</option>
+<option value="14">PRIVATE DEPOSIT INSURER</option>
+<option value="15">Estate</option>
+<option value="16">Company</option>
+<option value="17">Incorporated</option>
+<option value="18">Limited</option>
+<option value="19">Limited Liability Partnership</option>
+<option value="20">Professional Corporation</option>
+<option value="21">Professional Limited Liability Company</option>
+<option value="22">Registered Limited Liability Partnership</option>
+<option value="23">Not-For-Profit</option>
+<option value="24">DBA</option>
+<option value="25">Sole Proprietorship</option>
+<option value="26">Sole Corporation</option>
+<option value="27">Cooperative Corporation</option>
+<option value="28">Other</option>
+<option value="29">NoType</option>
+<option value="30">Exempted Limited Partnership</option>
+<option value="31">Private</option>
+<option value="32">Municipality</option>
+<option value="33">Business</option>
+<option value="34">Proprietary limited company</option>
+<option value="35">Special Limited Partnership</option>
+<option value="36">N/A</option>
+<option value="37">FOREIGN CORPORATION</option>
+<option value="38">HOSPITAL</option>
+<option value="39">Exempted Company</option>
+<option value="40">COMMMON LAW TRUST</option>
+<option value="41">NATIONAL BANKING ASSOCIATION</option>
+<option value="42">BANKRUPTCY ESTATE</option>
+<option value="43">Partnership</option>
+</select>
+                    </div>
+
+                    <div class="col-sm-2 col-lg-2 col-md-2 label-side">
+                        <span><label class="" for="UCCSearch_UCCSerach_txtOrgJur" id="UCCSearch_UCCSearch_lblOrgJur">Organization Jurisdiction</label>:</span>
+                    </div>
+                    <div class="col-sm-3 col-md-3 col-lg-3">
+                        <input class="form-control" id="UCCSearch_UCCSerach_txtOrgJur" name="UCCSearch_UCCSerach_txtOrgJur" size="30" type="text"></input>
+                    </div>
+                </div>
+
+                <div class="row trIndividual form-group">
+                    <div class="col-sm-2 col-lg-2 col-md-2 label-side">
+                        <span><label class="" for="UCCSearch_UCCSerach_txtLastName" id="UCCSearch_UCCSearch_lblLastName">Individuals Surname</label>: <em class="adaRed">*</em></span>&nbsp;&nbsp;
+                    </div>
+                    <div class="col-sm-3 col-md-3 col-lg-3">
+                        <input aria-labelledby="UCCSearch_UCCSearch_lblLastName" class="form-control" id="UCCSearch_UCCSerach_txtLastName" name="UCCSearch_UCCSerach_txtLastName" size="30" type="text"></input>
+                    </div>
+                    <div class="col-sm-2 col-lg-2 col-md-2 label-side">
+                        <span><label class="" id="UCCSearch_UCCSearch_lblFirstName">First Personal Name</label>:</span>&nbsp;&nbsp;
+                    </div>
+                    <div class="col-sm-3 col-md-3 col-lg-3">
+                        <input aria-labelledby="UCCSearch_UCCSearch_lblFirstName" class="form-control" id="UCCSearch_UCCSerach_txtFirstName" name="UCCSearch_UCCSerach_txtFirstName" size="30" type="text"></input>
+                    </div>
+                </div>
+
+                <div class="row trIndividual form-group">
+                    <div class="col-sm-2 col-lg-2 col-md-2 label-side">
+                        <span><label class="" id="UCCSearch_UCCSearch_lblMiddleName">Additional Name/Initial</label>:</span>&nbsp;&nbsp;
+                    </div>
+                    <div class="col-sm-3 col-md-3 col-lg-3">
+                        <input aria-labelledby="UCCSearch_UCCSearch_lblMiddleName" class="form-control" id="UCCSearch_UCCSerach_txtMiddleName" name="UCCSearch_UCCSerach_txtMiddleName" size="30" type="text"></input>
+                    </div>
+                    <div class="col-sm-2 col-lg-2 col-md-2 label-side">
+                        <span><label class="" id="UCCSearch_UCCSearch_lblSuffix">Suffix</label>:</span>&nbsp;&nbsp;
+                    </div>
+                    <div class="col-sm-3 col-md-3 col-lg-3">
+                        <select id='ddlSuffix' name='ddlSuffix' class='form-control' aria-labelledby='UCCSearch_UCCSearch_lblSuffix'  ><option  selected  value="" >Select</option><option  value="1" >Jr.</option><option  value="2" >Sr.</option><option  value="3" >2nd</option><option  value="4" >3rd</option><option  value="5" >II</option><option  value="6" >III</option><option  value="7" >IV</option><option  value="8" >V</option><option  value="9" >VI</option></select>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+        <div class="panel panel-default">
+            <div class="panel-primary">
+                <div class="panel-heading form-group"><a class="advancedsearchdropdown" id="advancedsearch" role="button" aria-expanded="true" aria-haspopup="true" href="#" data-toggle="collapse" data-target="#tradvancesearch">Advanced Search Options<span class="caret"></span></a></div>
+            </div>
+
+            <div id="tradvancesearch" class="panel-collapse collapse" aria-expanded="true">
+                <div class="row form-group">
+                    <div class="col-sm-2 col-lg-2 col-md-2 label-side">
+                        <span><label class="" for="ddlLienType" id="UCCSearch_UCCSearch_lblLienType">Lien Type</label>:</span>
+                    </div>
+                    <div class="col-sm-3 col-md-3 col-lg-3">
+                        <select id='ddlLienType' name='ddlLienType' class='form-control' disabledRule="{'I would like to file a','required'}"  ><option  selected  value="" >All</option><option  value="2" >Federal Tax Lien</option><option  value="1" >UCC Lien</option></select>
+                    </div>
+                </div>
+                <div class="row form-group">
+                    <div class="col-sm-2 col-lg-2 col-md-2 label-side">
+                        <span><label class="" id="UCCSearch_UCCSearch_lblFilingType">Filing Type</label>:</span>
+                    </div>
+                    <div class="col-sm-3 col-md-3 col-lg-3">
+                        
+                        
+                        <select id='ddlFilingType' name='ddlFilingType' class='form-control' rule="{'Filing Type','required'}"  ><option  selected  value="" >-- Select --</option><option  value="77" >Articles of Incorporation</option><option  value="79" >Certificate of Organization</option><option  value="127" >Certificate of Limited Partnership</option><option  value="130" >Foreign Registration Statement</option><option  value="134" >Business Trust Amendment Form</option><option  value="150" >Certificate of Amendment to Certificate of Limited Partnership</option><option  value="152" >Amendment to Certificate of Organization</option><option  value="2234" >Certificate of Registration</option><option  value="3234" >Statement of Termination</option><option  value="3258" >Statement of Partnership Authority</option><option  value="3280" >Articles of Domestication</option><option  value="4354" >Name Reservation LLC</option><option  value="4357" >Registered Agent Resignation</option><option  value="4363" >Commercial Registered Agent Listing Statement</option><option  value="4398" >Articles of Incorporation</option><option  value="5155" >Notice of Dissolution</option><option  value="5158" >Statement of Authority</option><option  value="5160" >Cancellation to a Statement of Authority</option><option  value="5162" >Statement of Termination</option><option  value="5165" >Articles of Incorporation</option><option  value="5168" >Name Reservation - Profit Corporation</option><option  value="5169" >Name Reservation - Not For Profit Corporation</option><option  value="5171" >Statement of Change - Registered Agent and/or Office-Foreign LLC</option><option  value="5182" >Statement of Revocation of Dissolution</option><option  value="5183" >Statement of Change - Registered Agent and/or Office</option><option  value="5199" >Annual Report / Renewal with changes</option><option  value="5211" >Statement of Dissociation</option><option  value="5217" >Statement of Qualification</option><option  value="5219" >Foreign Registration Statement</option><option  value="5221" >Name Reservation - Limited Partnership</option><option  value="5227" >Amendment of Foreign Registration</option><option  value="5240" >Application for Authority to Conduct Affairs</option><option  value="5242" >Amendment to Partnership Registration</option><option  value="5243" >Application for Authority to Transact Business</option><option  value="5244" >Notice of Dissolution</option><option  value="5245" >Amendment to Authority to Conduct Affairs</option><option  value="5246" >Notice of Cancellation</option><option  value="5249" >Certificate of Revocation of Dissolution</option><option  value="5253" >Amendment to Authority to Conduct Affairs</option><option  value="5255" >Notice of Withdrawal of Certificate of Authority</option><option  value="5259" >Articles of Dissolution</option><option  value="5260" >Statement/Articles of Merger - New Entity</option><option  value="5262" >Statement/Articles of Merger</option><option  value="5264" >Articles of Dissolution with Notice</option><option  value="5266" >Notice of Dissolution</option><option  value="5272" >Amendment of Foreign Registration</option><option  value="5273" >Statement of Dissolution</option><option  value="5275" >Articles of Amendment</option><option  value="5277" >Certificate of Merger - New Entity</option><option  value="5284" >Certificate of Merger</option><option  value="5328" >Statement/Articles of Merger</option><option  value="5329" >Certificate of Merger - Non Qualified</option><option  value="5330" >Notice of Dissolution - Domestic Profit</option><option  value="5331" >Amendment to Partnership Statement</option><option  value="5335" >Articles of Dissolution - Domestic Profit</option><option  value="5336" >Articles/Statement of Conversion</option><option  value="5337" >Registration of Linen Supplier Name</option><option  value="5338" >Cancellation of Partnership Registration</option><option  value="5346" >Articles of Conversion with Application for Certificate of Authority for LLC</option><option  value="5347" >Articles of Dissolution</option><option  value="5351" >Articles of Conversion Non-Qualified</option><option  value="5352" >Certificate of Conversion Non-Qualified</option><option  value="5364" >Annual Report / Renewal without changes</option><option  value="5374" >Articles of Revocation of Dissolution</option><option  value="5376" >Articles of Dissolution with Notice</option><option  value="5390" >Articles of Domestication</option><option  value="5397" >Statement of Domestication</option><option  value="5398" >Withdrawal of Certificate of Authority</option><option  value="5404" >Withdrawal of Designation of Agent</option><option  value="5408" >Articles of Share Exchange</option><option  value="5429" >Articles of Interest Exchange</option><option  value="5437" >Application for Reinstatement</option><option  value="5469" >Statement of Withdrawal</option><option  value="5472" >Articles of Correction</option><option  value="5474" >Articles/Statement of Correction</option><option  value="5481" >Transfer Reserved Name</option><option  value="5484" >External Deposit Fund</option><option  value="5490" >Articles of Amendment</option><option  value="5493" >Statement of Qualification</option><option  value="5494" >Letter of Resignation</option><option  value="5495" >Certificate of Limited Partnership</option><option  value="5496" >Certificate of Assumed and of True Name</option><option  value="5497" >Articles of Organization</option><option  value="5498" >Application for Certificate of Authority</option><option  value="5499" >Declaration of Trust</option><option  value="5500" >Articles of Amendment</option><option  value="5503" >Annual Report / Renewal without changes</option><option  value="5514" >Articles of Transfer</option><option  value="5517" >Transfer of Ownership of a DBA</option><option  value="5518" >Application for Reservation of Business Name</option><option  value="5519" >Articles of Transfer (Corporation)</option><option  value="5520" >Certificate of Amendment to Certificate of Ltd Liability Ltd Partnership (LLLP)</option><option  value="5521" >Application for Reinstatement</option><option  value="5522" >Commercial Registered Agent Changes</option><option  value="5523" >Certificate of Amendment to Certificate of Ltd Liability Ltd Partnership (LLLP)</option><option  value="5524" >Withdrawal of Registration of a Foreign Limited Liability Company</option><option  value="5525" >Application for Registration of Corporate Name</option><option  value="5526" >Application for Registration of Company/Partnership Name</option><option  value="5527" >Registration Information Change Form</option><option  value="5528" >Articles of Amendment</option><option  value="5529" >Registration Information Change Form</option><option  value="5530" >Amendment of Foreign Registration</option><option  value="5531" >Amendment of Foreign Registration</option><option  value="5532" >Certificate of Amendment to Certificate of Limited Partnership</option><option  value="5533" >Amendment to Statement of Qualification for Limited Liability Partnership</option><option  value="5534" >Business Trust Amendment Form</option><option  value="5535" >Commercial Registered Agent Termination</option><option  value="5536" >Commercial Registered Agent Resignation</option><option  value="5537" >Application for Withdrawal of a Foreign Profit/Non-Profit Corporation</option><option  value="5538" >Statement of Withdrawal of a Foreign Limited Liability Partnership</option><option  value="5539" >Statement of Withdrawal of a Foreign Limited Partnership</option><option  value="5540" >Statement of Withdrawal of a Foreign Limited Liability Limited Partnership</option><option  value="5541" >Cancellation of a Limited Liability Partnership</option><option  value="5542" >Application of Dissolution</option><option  value="5543" >Cancellation of a Business Trust</option><option  value="5544" >Cancellation of a Business Name Registration (DBA)</option><option  value="5545" >Cancellation of a General Partnership</option><option  value="5546" >Revocation of Dissolution (Corporation)</option><option  value="5547" >Statement of Correction to Rescind Voluntary Dissolution (LLC)</option><option  value="5548" >Certificate of Amendment to Certificate of Limited Partnership (Rescinding Dissolution)</option><option  value="5549" >Certificate of Amendment to Certificate of Ltd Liability Ltd Partnership (LLLP) (Rescinding Dissolution)</option><option  value="5550" >Transfer of Registration - Merger</option><option  value="5551" >Transfer of Registration - Conversion</option><option  value="5552" >Articles of Domestication</option><option  value="5553" >Amendment to a Statement of Authority</option><option  value="5554" >Renewal of Certificate of Assumed and of True Name</option><option  value="6" >Notice of Federal Tax Lien</option><option  value="7" >Amendment - Federal Tax Lien Amendment</option><option  value="8" >Notice of Refiling - Notice of Refiling</option><option  value="9" >Certificate of Discharge of Property</option><option  value="10" >Notice of Tax Lien - Certificate of Nonattachment</option><option  value="11" >Release</option><option  value="12" >Revocation of Release - Revocation of Release</option><option  value="13" >Certificate of Withdrawal After Release</option><option  value="40" >Filing Officer Statement</option><option  value="41" >Notice of Tax Lien – Correction</option><option  value="46" >Certificate of Subordination</option><option  value="49" >UCC-11 Information Request</option><option  value="51" >Federal Tax Lien Search and Copy Request</option><option  value="52" >Partial Release</option><option  value="53" >UCC-3 - Correction Statement</option><option  value="54" >UCC-3 - Amendment</option><option  value="55" >UCC-3 - Release</option><option  value="56" >UCC-3 - Other</option><option  value="1059" >Office Correction UCC Lien</option><option  value="1060" >Office Correct</option><option  value="1061" >Notice of Federal Tax Lien - Notice of Federal Tax Lien</option><option  value="1062" >Notice of Federal Tax Lien - Notice of Federal Tax Lien (Nominee/Alter Ego)</option><option  value="1063" >Notice of Federal Tax Lien - Notice of Federal Tax Lien – Other</option><option  value="1064" >Notice of Federal Tax Lien - Notice of Federal Estate Tax Lien</option><option  value="1066" >Amendment - Certificate of Duplication</option><option  value="1067" >Amendment - Partial Release of Federal Tax Lien</option><option  value="1068" >Release - Partial Revocation of Release of Federal Tax Lien</option><option  value="1069" >Release - Partial Withdrawal of Filed Notice of Federal Lien</option><option  value="1070" >Release - Certificate of Release of Federal Tax Lien (Erroneous Lien)</option><option  value="1071" >Release - Partial Withdrawal of Filed Notice of Federal Tax Lien after Release</option><option  value="1072" >Release - Certificate of Subordination</option><option  value="1073" >Release - Certificate of Discharge of Property</option><option  value="1074" >Release - Certificate of Subordination of Federal Estate Tax Lien</option><option  value="1075" >Withdrawal</option><option  value="1077" >UCC-3 - Assignment-Partial</option><option  value="1078" >Release - Federal Tax Lien Certificate of Release</option><option  value="1080" >Filing Officer Statement</option><option  value="1084" >Abstract of Judgement - Initial Filing</option><option  value="1085" >Judgement - Amendment</option><option  value="1086" >Judgement - Termination</option><option  value="1087" >Amendment - Certificate of Non-Attachment</option><option  value="1088" >Amendment - Other Amendment</option><option  value="1089" >Notice of Release - Notice of Release</option><option  value="1090" >Notice of Partial Release - Notice of Partial Release</option><option  value="1091" >Amendment - Amended or Corrected Notice</option><option  value="1092" >Withdrawal - Withdrawal</option><option  value="1093" >Amendment - Certificate of Subordination</option><option  value="1094" >Judgment Lien Certificate</option><option  value="1095" >Amendment - Certificate of Discharge of Property</option><option  value="1096" >Second Judgment Lien Certificate</option><option  value="1097" >Information for Public Notice - Federal Tax Lien - Statement of Fact</option><option  value="1098" >Information for Public Notice - Judgment Lien - Statement of Fact</option><option  value="1099" >Amendment Statement</option><option  value="1100" >Statement of Correction</option><option  value="1102" >Office Correct</option><option  value="1103" >PRER Redaction</option><option  value="1104" >PRER Redaction</option><option  value="1106" >Notice of Federal Tax Lien - Notice of Pension Benefit Tax Lien</option><option  value="2120" >UCC Data Sales - Full Database</option><option  value="2121" >UCC Data Sales - Monthly Update</option><option  value="2122" >UCC Data Sales - Monthly Update (6 Month Subscription)
+</option><option  value="2123" >UCC Data Sales - Monthly Update (12 Month Subscription)</option><option  value="2136" >UCC-1 - Manufactured Housing</option><option  value="2137" >UCC-1 - Public Financing</option><option  value="2138" >UCC-1 - Transmitting Utility</option><option  value="2139" >UCC-3 - Amendment Collateral Delete</option><option  value="2140" >UCC-3 - Amendment Collateral Restate</option><option  value="2141" >UCC-3 - Amendment Collateral Add</option><option  value="2142" >UCC-3-Amendment Party - Debtor Add</option><option  value="2143" >UCC-3-Amendment Party - Debtor Change</option><option  value="2144" >UCC-3-Amendment Party - Debtor Delete</option><option  value="2145" >UCC-3-Amendment Party - Secured Party Add</option><option  value="2146" >UCC-3-Amendment Party - Secured Party Change</option><option  value="2147" >UCC-3-Amendment Party - Secured Party Delete</option><option  value="2148" >UCC-3 - Continuation</option><option  value="2149" >UCC-3-Amendment - Continuation / Assignment</option><option  value="2150" >UCC-3-Amendment - Continuation / Debtor Add</option><option  value="2151" >UCC-3-Amendment - Continuation / Debtor Change</option><option  value="2152" >UCC-3-Amendment - Continuation / Debtor Delete</option><option  value="2153" >UCC-3-Amendment - Continuation / Secured Party Add</option><option  value="2154" >UCC-3-Amendment - Continuation / Secured Party Change</option><option  value="2155" >UCC-3-Amendment - Continuation / Secured Party Delete</option><option  value="2156" >UCC-1 - Cooperative Filing</option><option  value="2157" >UCC-3 - Assignment</option><option  value="2158" >UCC-3 - Termination</option><option  value="2159" >UCC-5 - Information Statement</option><option  value="2160" >UCC-1 - Initial Financing Statement</option><option  value="1" >Trade/Service Mark Registration</option><option  value="21" >Certification Mark Registration</option><option  value="22" >Collective Mark Registration</option><option  value="23" >Change of Owner Name</option><option  value="24" >Assignment of Mark Registration</option><option  value="25" >Mark Renewal</option><option  value="28" >Cancellation of Mark</option><option  value="29" >Legacy Image Filing</option><option  value="30" >Information for Public Notice</option><option  value="31" >Affidavit</option><option  value="32" >Debit Memo</option><option  value="33" >Miscellaneous</option><option  value="34" >Statement of Fact</option><option  value="35" >Information Update</option><option  value="36" >Correspondence</option><option  value="37" >Office Correct</option><option  value="39" >Amendment</option><option  value="40" >Mark Registration Expired</option><option  value="41" >Contact Information/EIN Update</option><option  value="42" >PRER Redaction</option><option  value="1" >New Notary Application</option><option  value="2" >Renew Commission</option><option  value="3" >Amend Commission</option><option  value="4" >Notary Oath Returns</option><option  value="5" >Notary Bond Update</option><option  value="6" >eNotary Application Filing</option><option  value="7" >eNotary Exam Update Filing</option><option  value="8" >eNotary Refresher Course Update Filing</option><option  value="9" >Plain Copy Request</option><option  value="10" >Certified Copy Request</option><option  value="11" >New Notary Online</option><option  value="12" >Notary Renewal Online</option><option  value="13" >Notary Amendment Online</option><option  value="15" >Electronic Notary Registration</option><option  value="16" >Notary Services Fee</option><option  value="17" >Certification Fee</option><option  value="18" >Administrative Action - Internal</option><option  value="19" >Administrative Action - External</option><option  value="20" >Fine</option><option  value="21" >Notary Commission Cancellation</option><option  value="22" >Fee For Notary Online Training Class</option><option  value="23" >Electronic Notary Public Registration Amendment</option><option  value="24" >Electronic Notary Public Cancellation</option><option  value="25" >Electronic Notary Registration Renewal</option><option  value="26" >Electronic Notarization Exemplar</option><option  value="27" >Office Correct</option><option  value="28" >Class Transfer</option><option  value="29" >Class Cancellation</option><option  value="30" >Contact Information Update</option><option  value="31" >Notary Commission Number Change</option><option  value="32" >Notary Status Change</option><option  value="33" >Miscellaneous Fee - Notary</option><option  value="34" >Resign Commission/Appointment</option><option  value="35" >Add\Remove Hold</option><option  value="36" >Civil Law Notary Application</option><option  value="37" >Appointment of Protocol Custodian and Seal</option><option  value="38" >Exam Results - Pass</option><option  value="39" >Exam Results - Retake Required</option><option  value="40" >Resign Civil Law Notary Appointment</option><option  value="41" >Annual Report </option><option  value="42" >Report Lost or Stolen Seal</option><option  value="44" >Seal or Signature Change </option><option  value="45" >Registration as Online Notary Public</option><option  value="46" >Data error correction</option><option  value="47" >Replace</option><option  value="48" >Service Provider Update</option><option  value="49" >Status Change</option><option  value="50" >Record Update</option><option  value="51" >Report Lost or Stolen Seal</option><option  value="52" >Resign Commission/Appointment</option><option  value="53" >PRER Redaction</option><option  value="54" >Appointment Revoked for Failure to File Annual Report</option><option  value="55" >Commission Expired</option><option  value="56" >Notary Expired</option><option  value="1" >Generate Apostille/Certification</option></select>
+                    </div>
+
+                </div>
+
+                <div id="divLienAction" class="row form-group" style="display:none">
+                    <div class="col-sm-2 col-lg-2 col-md-2 label-side">
+                        <span><label class="" id="UCCSearch_UCCSearch_lblAction">Filing Action</label>:</span>
+                    </div>
+                    <div class="col-sm-3 col-md-3 col-lg-3">
+                        
+                        
+                        <select id='ddlLienAction' name='ddlLienAction' class='form-control' disabledRule="{'Filing Action','required'}"  ><option  value="0" >-- Select --</option><option  value="1" >Initial Financing Statement</option><option  value="2" >Manufactured Housing</option><option  value="3" >Public Financing</option><option  value="4" >Transmitting Utility</option><option  value="1080" >Cooperative Filing</option></select>
+                    </div>
+                </div>
+                <div id="divLienActionType" class="row form-group" style="display:none">
+                    <div class="col-sm-2 col-lg-2 col-md-2 label-side">
+                        <span><label class="" for="ddlLienActionType" id="UCCSearch_UCCSearch_lblActionType">Action Type</label>:</span>
+                    </div>
+                    <div class="col-sm-3 col-md-3 col-lg-3">
+                        <select id='ddlLienActionType' name='ddlLienActionType' class='form-control' disabledRule="{'Action Type','required'}"  ><option  selected  value="" >-- Select --</option><option  value="1" >Debtor Add</option><option  value="2" >Debtor Change</option><option  value="3" >Debtor Delete</option><option  value="4" >Secured Party Add</option><option  value="5" >Secured Party Change</option><option  value="6" >Secured Party Delete</option></select>
+
+                    </div>
+                </div>
+                <div class="row form-group">
+                    <div class="col-sm-2 col-lg-2 col-md-2 label-side">
+                        <span><label class="" id="UCCSearch_UCCSearch_lblStatus">Lien Status</label>:</span>
+                    </div>
+                    <div class="col-sm-3 col-md-3 col-lg-3">
+                        
+                        <select Multiple="multiple" Name="ddlLienStatus" class="form-control" id="ddlLienStatus" name="ddlLienStatus"><option selected="selected" value="0">All</option>
+<option value="1">Active</option>
+<option value="7">Released</option>
+<option value="8">Withdrawn</option>
+<option value="12">Purged</option>
+<option value="6">Lapsed</option>
+</select>
+                    </div>
+
+                </div>
+
+                <div class="row form-group">
+                    <div class="col-sm-2 col-lg-2 col-md-2 label-side">
+                        <span><label class="" id="UCCSearch_UCCSearch_lblFilingDateFrom">Filing Date From</label>:</span>
+                    </div>
+
+                    <div class="col-sm-3 col-md-3 col-lg-3">
+                        <input aria-labelledby="UCCSearch_UCCSearch_lblFilingDateFrom" class="form-control" date="true" id="UCCSearch_UCCSerach_txtFilingDateFrom" name="UCCSearch_UCCSerach_txtFilingDateFrom" size="15" type="text"></input>
+                    </div>
+                    <div class="col-md-1 col-sm-1 col-lg-1"></div>
+                    <div class="col-sm-2 col-lg-2 col-md-2 label-side">
+                        <span><label class="" id="UCCSearch_UCCSearch_lblFilingDateTo">Filing Date To</label>:</span>&nbsp;&nbsp;
+                    </div>
+
+                    <div class="col-sm-3 col-md-3 col-lg-3">
+                        <input aria-labelledby="UCCSearch_UCCSearch_lblFilingDateTo" class="form-control" date="true" id="UCCSearch_UCCSerach_txtFilingDateTo" name="UCCSearch_UCCSerach_txtFilingDateTo" size="15" type="text"></input>
+                    </div>
+                </div>
+
+                <div class="row form-group">
+                    <div class="col-sm-2 col-lg-2 col-md-2 label-side">
+                        <span><label class="" id="UCCSearch_UCCSearch_lblLapseDateFrom">Lapse Date From</label>:</span>
+                    </div>
+                    <div class="col-sm-3 col-md-3 col-lg-3">
+                        <input aria-labelledby="UCCSearch_UCCSearch_lblLapseDateFrom" class="form-control" date="true" id="UCCSearch_UCCSerach_txtLapseDateFrom" name="UCCSearch_UCCSerach_txtLapseDateFrom" size="15" type="text"></input>
+                    </div>
+                    <div class="col-md-1 col-sm-1 col-lg-1"></div>
+                    <div class="col-sm-2 col-lg-2 col-md-2 label-side">
+                        <span><label class="" id="UCCSearch_UCCSearch_lblLapseDateTo">Lapse Date To</label>:</span>
+                    </div>
+
+                    <div class="col-sm-3 col-md-3 col-lg-3">
+                        <input aria-labelledby="UCCSearch_UCCSearch_lblLapseDateTo" class="form-control" date="true" id="UCCSearch_UCCSerach_txtLapseDateTo" name="UCCSearch_UCCSerach_txtLapseDateTo" size="15" type="text"></input>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row form-group" align="center">
+            <input class="button showresult" id="UCCSearch_UCCSearch_btnSearch" name="btnSearch" onclick="uccSearchVM.SearchButtonClick(frm_UCCSearch)" type="button" value="Search"></input>
+            <input class="button showresult" id="UCCSearch_UCCSearch_btnClear" name="btnClear" onclick="uccSearchVM.ClearInputFields()" type="button" value="Clear"></input>
+        </div>
+        <input type="hidden" value="" id="searchType" name="searchType" />
+        <input type="hidden" value="" name="hdnSuffixDesc" id="hdnSuffixDesc" />
+    </div>
+</div>
+<script>
+	var errMsg;
+	var lientype = '';
+
+
+	$(document).ready(function () {
+
+		//For filing date
+		var FromEndDate = new Date();
+		$('#UCCSearch_UCCSerach_txtFilingDateFrom,#UCCSearch_UCCSerach_txtFilingDateTo').datepicker({
+			dateFormat: 'mm/dd/yy',
+			autoclose: true,
+			buttonImage: "../Themes/Default/Images/icon_calender.gif",
+			buttonImageOnly: true,
+			showOn: 'both',
+			buttonText: 'Select Date',
+			changeMonth: true,
+			showAnim: 'slideDown',
+			changeYear: true,
+			endDate: FromEndDate
+		});
+
+		var model = {"UCCLienInformation":{"UCCSearchLienInformaion":[],"UCCLienInformaion":{"IfsNumber":null,"CaseNumber":null,"FilingStatus":null,"FilingType":null,"FilingDate":null,"FilingDateString":null,"StatusDescription":null,"ExipirationDate":null,"DateOfEntry":null,"FilingAction":null,"NameofCourt":null,"LienId":0,"AmountDue":0,"AmountRemaining":0,"InterestRate":0,"IsInterestRateVaried":false,"LapseDate":null,"SubmitterEntityName":null,"SubmitterFirstName":null,"SubmitterLastName":null,"SubmitterMiddleName":null,"SubmitterSuffix":null,"DebtorEntityName":null,"DebtorFirstName":null,"DebtorLastName":null,"DebtorMiddleName":null,"DebtorSuffix":null,"SecuredPartyEntityName":null,"SecuredPartyFirstName":null,"SecuredPartyLastName":null,"SecuredPartyMiddleName":null,"SecuredPartySuffix":null,"LienFilingTypeID":0},"OnlineUccInformation":{"OnlineCollateral":null,"OnlineAlternativeDesignation":null,"onlineFilerReferenceData":null,"IsOnlineFinancingStatement":false,"OnlineFinancingStatement":null,"OnlineNameandAddress":null,"OnlineRealEstateDesc":null,"OnlineMiscellaneous":null,"OnlineColleteralInfo":null,"OnlineAdditionalData":false},"BusinessFilingID":0,"LienSubTypeDesc":null,"UCCFilingTypeId":0,"UCCFilingActionId":0,"IsPreventTerminations":false,"IsOnline":false,"Module":null,"IfsNumber":null,"LinkedIfsNumber":null,"FilingType":null,"FilingAction":null,"MaturityDate":null,"PurgedDate":null,"FilingStatus":null,"FilingStatusReason":null,"FilingDate":null,"Debtors":[],"SecuredParties":[],"FilingNumber":null,"SerialNumber":null,"WorkOrderNumber":null,"WorkFlowId":0,"UCC1FilingType":null,"StageId":0,"LienId":0,"LienTypeId":0,"IsSecondLienConfirmed":false,"IsContinue":false,"PreviousMaturityDate":null,"Filings":[],"LienStatus":0,"LienStatusReason":0,"ProductInfo":null,"Transactionid":0},"LienTypeId":0,"LienType":null,"FilingTypeId":0,"FilingActionId":0,"ActionTypeId":0,"IndexType":null,"DebtorName":{"IsIndividual":false,"IdentifyingNumber":null,"Organizational":{"OrganizationalType":null,"OrganizationTypeID":null,"OrganizationJurisdiction":"","OrganizationalID":"","OrganizationName":null,"EntityNumber":null,"FEINumber":0,"FEIStatusId":0,"TINNo":null},"Individual":{"LastName":null,"FirstName":null,"MiddleName":null,"Suffix":null,"SuffixId":null,"OtherSuffix":null,"SSNNo":null},"Address":{"LastUpdatedDate":null,"LastUpdatedByUserID":0,"TransactionTypeId":0,"ZipExtension":null,"PrincipalOrSignatureTab":false,"ddlCity":null,"IsSameAsBusinessAddress":false,"IsSameAsHomeAddress":false,"EmailAddress":null,"PhoneNumber":null,"ModifiedDate":"\/Date(-62135578800000)\/","IsUndeliverable":false,"CountyDescription":null,"FaxNumber":null,"EmployerName":null,"PhoneNo":null,"EntityFilingTypeId":0,"EntityTypeId":0,"PhoneExtension":null,"IsNoHomePhoneSelected":false,"IsNoBusinessPhoneSelected":false,"EmployeeStatusId":0,"StatedAuthority":null,"FullAddress":"N/A","CertificateFieldFullAddress":"","FullAddress_ZipValidated":"","FullAddressHTML":"","UCCFullAddress":"","UCCFullAddressTest":"","FullAddress1":"N/A","FullAddress1_ZipValidated":"","FullAddress_NoPlusFourCode":"","FullAddressOnlyStreetDetails":"","FullAddressWithOutStreetDetails":"","FullAddressWithOutStreetDetails_ValidatedZipCode":"","FullAddressWithOutCountry":"","FullAddressWithCityStateZipcode":"","AuditFields":{"AddedBy":null,"AddedDate":"\/Date(-62135578800000)\/","UpdatedBy":null,"UpdatedDate":"\/Date(-62135578800000)\/","DeletedBy":null,"DeletedDate":"\/Date(-62135578800000)\/","IPAddress":null,"UserName":null},"ID":0,"Attention":null,"StreetAddress":null,"StreetAddress1":null,"StreetAddress2":null,"CityID":0,"City":null,"CityNew":null,"StateID":0,"State":null,"OtherState":null,"ZipID":0,"Zip5":null,"Zip4":null,"PostalCode":null,"CountyID":null,"County":null,"OtherCounty":null,"CountryID":null,"Country":null,"CountryDesc":null,"OtherCountry":null,"IsAddressUndeliverable":false,"InitialNoticeStreetAddress1":null,"InitialNoticeStreetAddress2":null,"InitialNoticeState":null,"InitialNoticeCity":null,"InitialNoticeCityDDText":null,"InitialNoticeZip5":null,"InitialNoticepostalcode":null,"InitialNoticeOtherstate":null,"InitialNoticeCountry":null,"IsValidated":null},"FullName":"","UCCFullName":"","UCCDebtorFullName":"","JudgementFullName":"","PrefixID":null,"EmailAddress":null,"PhoneNumber":null,"FaxNumber":null,"AuditFields":{"AddedBy":null,"AddedDate":"\/Date(-62135578800000)\/","UpdatedBy":null,"UpdatedDate":"\/Date(-62135578800000)\/","DeletedBy":null,"DeletedDate":"\/Date(-62135578800000)\/","IPAddress":null,"UserName":null},"UIN":null,"PartyType":null,"SSNFTIN":null,"EntityNumber":null,"FEINDetails":null},"SearchType":"SecuredParty","SearchValue":null,"FilingNumber":"","FilingStatus":"","FilingStatusReason":null,"FilingStatusReasonId":0,"PageID":1,"PageCount":10,"TotalRowCount":0,"SearchCriteria":"SW","DateFiledFrom":"","DateFiledTo":"","LapseDateFrom":"","LapseDateTo":"","ExpiredDateFrom":null,"ExpiredDateTo":null,"FirstName":"","LastName":"","MiddleName":"","Suffix":"","OrgName":"ON DECK","Address":{"LastUpdatedDate":null,"LastUpdatedByUserID":0,"TransactionTypeId":0,"ZipExtension":null,"PrincipalOrSignatureTab":false,"ddlCity":null,"IsSameAsBusinessAddress":false,"IsSameAsHomeAddress":false,"EmailAddress":null,"PhoneNumber":null,"ModifiedDate":"\/Date(-62135578800000)\/","IsUndeliverable":false,"CountyDescription":null,"FaxNumber":null,"EmployerName":null,"PhoneNo":null,"EntityFilingTypeId":0,"EntityTypeId":0,"PhoneExtension":null,"IsNoHomePhoneSelected":false,"IsNoBusinessPhoneSelected":false,"EmployeeStatusId":0,"StatedAuthority":null,"FullAddress":"N/A","CertificateFieldFullAddress":"","FullAddress_ZipValidated":"","FullAddressHTML":"","UCCFullAddress":"","UCCFullAddressTest":"","FullAddress1":"N/A","FullAddress1_ZipValidated":"","FullAddress_NoPlusFourCode":"","FullAddressOnlyStreetDetails":"","FullAddressWithOutStreetDetails":"","FullAddressWithOutStreetDetails_ValidatedZipCode":"","FullAddressWithOutCountry":"","FullAddressWithCityStateZipcode":"","AuditFields":{"AddedBy":null,"AddedDate":"\/Date(-62135578800000)\/","UpdatedBy":null,"UpdatedDate":"\/Date(-62135578800000)\/","DeletedBy":null,"DeletedDate":"\/Date(-62135578800000)\/","IPAddress":null,"UserName":null},"ID":0,"Attention":null,"StreetAddress":null,"StreetAddress1":"","StreetAddress2":"","CityID":0,"City":"","CityNew":null,"StateID":0,"State":"","OtherState":null,"ZipID":0,"Zip5":"","Zip4":null,"PostalCode":null,"CountyID":null,"County":null,"OtherCounty":null,"CountryID":null,"Country":"","CountryDesc":null,"OtherCountry":null,"IsAddressUndeliverable":false,"InitialNoticeStreetAddress1":null,"InitialNoticeStreetAddress2":null,"InitialNoticeState":null,"InitialNoticeCity":null,"InitialNoticeCityDDText":null,"InitialNoticeZip5":null,"InitialNoticepostalcode":null,"InitialNoticeOtherstate":null,"InitialNoticeCountry":null,"IsValidated":null},"DebtorRadioType":"Organization","SuffixDesc":"","IdentifyingNumber":null,"SerialNumber":null,"CaseNumber":null,"LienNumber":"","TransactionTypeID":null,"HasSecondJudgmentLienCertificateHistory":false,"isLienSearchPerformed":false,"IsLienNotFound":false,"IsRadioClickHappend":false,"IsFederalLienSearch":false,"LienInformation":[]};
+		if (model != null) {
+			//$("#ddlLienType").val(lientype).trigger('click');
+			$("input[type=radio][name='rdbType']").filter('[value="'+model.SearchType+'"]').prop('checked', true).trigger('click');
+			$("#UCCSearch_UCCSearch_txtFilingNo").val(model.FilingNumber);
+			$("#UCCSearch_UCCSearch_txtLienNo").val(model.LienNumber);
+			$("#ddlSearchLogic").val(model.SearchCriteria);
+			$("input[type=radio][name='rdbDebtorType']").filter('[value="'+model.DebtorRadioType+'"]').prop('checked', true).trigger('click');
+			$("#UCCSearch_UCCSerach_txtFirstName").val(model.FirstName);
+			$("#UCCSearch_UCCSerach_txtMiddleName").val(model.MiddleName);
+			$("#UCCSearch_UCCSerach_txtLastName").val(model.LastName);
+			$("#ddlSuffix").val(model.Suffix);
+			$("#UCCSearch_UCCSerach_txtOrgName").val(model.OrgName);
+			$("#UCCSearch_UCCSerach_txtAddr1").val(model.Address.StreetAddress1);
+			$("#UCCSearch_UCCSerach_txtAddr2").val(model.Address.StreetAddress2);
+			$("#UCCSearch_UCCSerach_txtCountry").val(model.Address.Country);
+			$("#UCCSearch_UCCSerach_txtZip").val(model.Address.Zip5);
+			$("#UCCSearch_UCCSerach_txtCity").val(model.Address.City);
+			$("#UCCSearch_UCCSerach_txtState").val(model.Address.State);
+			$("#ddlLienStatus").val(model.FilingStatus).trigger('click');
+			$("#UCCSearch_UCCSerach_txtFilingDateFrom").val(model.DateFiledFrom).trigger('change');
+			$("#UCCSearch_UCCSerach_txtFilingDateTo").val(model.DateFiledTo).trigger('change');
+			$("#UCCSearch_UCCSerach_txtLapseDateFrom").val(model.LapseDateFrom).trigger('change');
+			$("#UCCSearch_UCCSerach_txtLapseDateTo").val(model.LapseDateTo).trigger('change');
+
+            // Always update the text of the "All" option in ddlLienType
+            $('#ddlLienType option').each(function () {
+                if ($(this).text() === 'All') {
+                    $(this).text('-- Select --');
+                }
+			});
+
+            // Set the value of ddlLienType based on model.LienTypeId if it's not 0 or null
+            if (model.LienTypeId !== 0 && model.LienTypeId != null) {
+                $("#ddlLienType").val(model.LienTypeId).trigger('change');
+            }
+
+            // Handling ddlFilingType
+            if (model.FilingTypeId !== 0 && model.FilingTypeId != null) {
+                $("#ddlFilingType").val(model.FilingTypeId).trigger('change');
+            }
+            else {
+                $("#ddlLienType").trigger('change');
+            }
+
+            if (model.FilingActionId !== 0 && model.FilingActionId != null) {                
+                $("#ddlLienAction").val(model.FilingActionId).trigger('change');
+            }
+            else {
+                $('#ddlLienAction').hide();
+            }
+
+            if (model.ActionTypeId !== 0 && model.ActionTypeId != null) {
+                $("#ddlLienActionType").val(model.ActionTypeId);
+            }
+
+            // Expand the advanced search section
+            //$("#advancedsearch").attr("aria-expanded", "true");
+            //$("#tradvancesearch").addClass("in").attr("aria-expanded", "true");
+		}
+		else {
+            // Change the text of the dropdown option with text "All"
+            $('#ddlLienType option').each(function () {
+                if ($(this).text() === 'All') {
+                    $(this).text('-- Select --');
+                }
+            });
+
+            $('#ddlFilingType').empty().append('<option value="">-- Select --</option>');
+
+            /*$("#ddlFilingType").val('0').trigger('click');*/
+			$("#ddlLienStatus").val('0').trigger('click');
+
+			//$("#ddlFilingType").val('0').trigger('click');
+			//$("#ddlLienStatus").val('0').trigger('click');
+		}
+
+		if ('No records found with your search criteria.'!= null && 'No records found with your search criteria.' != '')
+			errorDialog('No records found with your search criteria.');
+
+		//var option = new Option("All", ""); $('#ddlFilingType').append(option);
+		//when select radio button
+		$("input[type='radio']").click(function () {
+			$(this).closest('div').find("input[type='text']").focus();
+		});
+
+		$("#UCCSearch_UCCSerach_txtLapseDateFrom").datepicker('option', {
+
+			'minDate': null,
+			'maxDate': null
+		});
+
+		$("#UCCSearch_UCCSerach_txtLapseDateTo").datepicker('option', {
+
+			'minDate': null,
+			'maxDate': null
+		});
+
+		// bug id 102691
+		$('#rdbDebtor').focus(function () {
+			$('#UCCSearch_UCCSerach_txtLastName,#UCCSearch_UCCSerach_txtFirstName,#UCCSearch_UCCSerach_txtMiddleName,#UCCSearch_UCCSerach_txtOrgName,#UCCSearch_UCCSerach_txtFilingDateFrom,#UCCSearch_UCCSerach_txtFilingDateTo,#UCCSearch_UCCSerach_txtLapseDateFrom,#UCCSearch_UCCSerach_txtLapseDateTo,#ddlLienStatus').val('');
+			$("#trDebtor").find("input[type=text],select").val("");
+			$("#tblSearch").find("input[type=text],select").val("");
+			$("#tradvancesearch").find("input[type=text],select").val("");
+			$("#ddlSearchLogic").val("SW");
+            $("#ddlLienStatus").val('0');
+			$("#ddlFilingType").val('0');
+            $('#divLienAction').hide();
+            $('#ddlFilingType').empty().append('<option value="">-- Select --</option>');
+			//$("#ddlLienType").trigger('change');
+		})
+
+		$('#rdbSecuredParty').focus(function () {
+			$('#UCCSearch_UCCSerach_txtLastName,#UCCSearch_UCCSerach_txtFirstName,#UCCSearch_UCCSerach_txtMiddleName,#UCCSearch_UCCSerach_txtOrgName,#UCCSearch_UCCSerach_txtFilingDateFrom,#UCCSearch_UCCSerach_txtFilingDateTo,#UCCSearch_UCCSerach_txtLapseDateFrom,#UCCSearch_UCCSerach_txtLapseDateTo,#ddlLienStatus').val('');
+			$("#trDebtor").find("input[type=text],select").val("");
+			$("#tblSearch").find("input[type=text],select").val("");
+			$("#tradvancesearch").find("input[type=text],select").val("");
+			$("#ddlSearchLogic").val("SW");
+            $("#ddlLienStatus").val('0');
+            $('#ddlFilingType').empty().append('<option value="">-- Select --</option>');
+			$("#ddlFilingType").val('0');
+			$('#divLienAction').hide();
+			//$("#ddlLienType").trigger('change');
+        })
+
+        $('#rdbLienNo').focus(function () {
+            $("#tblSearch").find("input[type=text],select").val("");
+            $("#tradvancesearch").find("input[type=text],select").val("");
+            $('#ddlFilingType').empty().append('<option value="">-- Select --</option>');
+        })
+        $('#rdbFilingNo').focus(function () {
+            $("#tblSearch").find("input[type=text],select").val("");
+            $("#tradvancesearch").find("input[type=text],select").val("");
+            $('#ddlFilingType').empty().append('<option value="">-- Select --</option>');
+        })
+	});
+
+	function validateonlynumbers(e) {
+		var regex = new RegExp("^[a-zA-Z0-9-]+$")
+		var key = String.fromCharCode(!e.charCode ? e.which : e.charCode);
+		if (!regex.test(key)) {
+			e.preventDefault();
+			return false;
+		}
+	}
+
+    // Event handler for Lien Type dropdown
+    $('#ddlLienType').change(function () {
+        var lienType = $('#ddlLienType').val();
+        if (lienType == "") {
+            lienType = 0;
+        }
+
+        PopulateUCCFilingTypeListBox(lienType, 'ddlFilingType');
+        $('#divLienAction').hide();
+        $('#divLienActionType').hide();
+    });
+
+	// to clear all the fields
+	function doclear() {
+		$("#tblMain").find("input[type=text],select").val("");
+		$('#rdbFilingNo,#rdbIndividual').prop('checked', true).trigger("change");
+	}
+	//// This function is called for type of search in LIEN <- no its not...consider removing.
+	function RadioButtonClick(selectedRadio) {
+		if (selectedRadio == 'FilingNo')
+		{
+			$('#trFilingNo').show(); $('#trDebtor').hide();
+			$('#UCCSearch_UCCSearch_txtFilingNo').focus();
+		}
+		else if (selectedRadio == 'DebtorName' || selectedRadio == 'SecuredParty')
+		{
+			$('#trFilingNo').hide(); $('#trDebtor').show();
+			$('#UCCSearch_UCCSerach_txtFirstName').focus();
+		}
+	}
+	//// This function is called for type of selection for debtor/secured party
+	function DebtorTypeClick(selectedRadio) {
+		if (selectedRadio == 'Individual') {
+			$('.trIndividual').show();
+			$('.trOrganization').hide();
+			$("#UCCSearch_UCCSerach_txtOrgName").val("");
+
+			$('#UCCSearch_UCCSerach_txtFirstName').focus();
+		}
+		else if (selectedRadio == 'Organization') {
+			$('.trIndividual').hide();
+			$('.trOrganization').show();
+			$("#UCCSearch_UCCSerach_txtFirstName").val("");
+			$("#UCCSearch_UCCSerach_txtMiddleName").val("");
+			$("#UCCSearch_UCCSerach_txtLastName").val("");
+			$("#ddlSuffix").val("");
+
+			$('#UCCSearch_UCCSerach_txtOrgName').focus();
+		}
+	}
+
+	//// Enter KeyPress event
+	$('#tblSearch').keypress(function (e) {
+		if (e.which == 13) {
+			$('#btnSearch').trigger('click');
+
+		}
+	});
+
+	// Filing type dropdown Filling based on Lien selection
+	
+
+	// Filing type dropdown Filling based on Lien selection
+	function PopulateUCCFilingTypeListBox(lienTypeId, ElementName) {
+		$.ajax({
+			type: "POST",
+			url: '/UCCSearch/GetUCCFilingTypesSearch',
+			async: false,
+			data: {
+				LienTypeId: lienTypeId
+			},
+			success: function (data) {
+				data = jQuery.parseJSON(data);
+				var lienTypeSelect = $("#" + ElementName), option = '';
+                $(lienTypeSelect).empty();
+                lienTypeSelect.append('<option value="">-- Select --</option>');
+				for (var i = 0; i < data.length; i++) {
+					option += "<option value='" + data[i].Key + "'>" + data[i].Value + "</option>"
+				}
+				lienTypeSelect.append(option);
+				lienTypeSelect.select = 0
+			},
+			error: function (xhr) {
+				errorDialog('Error at UCC Filing Type For Lien :' + xhr.responseText);
+			}
+		});
+	}
+
+    function ResetUCCFilingActionListBox() {
+        var filingActionSelect = $('#divLienAction'), option = '';
+        $(filingActionSelect).empty();
+
+        option += "<option value=''>-- Select --</option>";
+        filingActionSelect.append(option);
+        filingActionSelect.select = 0;
+    }
+
+	$('#ddlFilingType').change(function () {
+        getUCCFilingAction(this);
+	});
+
+    function getUCCFilingAction(obj) {
+        FilingAction(obj);
+	}
+
+    function FilingAction(obj) {
+        var FilingTypeId = $(obj).val() + '';
+        if (FilingTypeId != "" && FilingTypeId != "null") { // UCC Filing Type
+            PopulateUCCFilingActionListBox(FilingTypeId, 'ddlLienAction')
+        }
+        else {
+            ResetUCCFilingActionListBox();
+        }
+    }
+
+	function PopulateUCCFilingActionListBox(uCCFilingTypeId, ElementName) {
+		$.ajax({
+			type: "POST",
+			url: '/UCCSearch/GetUCCFilingActions',
+			async: false,
+			data: {
+				UCCFilingTypeId: uCCFilingTypeId
+			},
+			success: function (data) {
+				data = jQuery.parseJSON(data);
+				var filingActionSelect = $("#" + ElementName), option = '';
+                $(filingActionSelect).empty();
+
+				for (var i = 0; i < data.length; i++) {
+					option += "<option value='" + data[i].Key + "'>" + data[i].Value + "</option>"
+				}
+				filingActionSelect.append(option);
+				filingActionSelect.select = 0;
+				/*$("#ddlLienAction").val('0').trigger('click');*/
+
+				//  the idea is, if the method gets value for the dropdown then show/hide it here.
+				if (data.length <= 1) {
+					// lets hide this drop down since it has no values.
+					$('#divLienAction').hide();
+				}
+				else {
+					// lets show this drop down since it has values.
+                    $('#divLienAction').show();
+                    $("#ddlLienAction").show();
+				}
+			},
+			error: function (xhr) {
+				errorDialog('Error at divLienAction :' + xhr.responseText);
+			}
+		});
+	}
+
+
+    $('#ddlLienAction').change(function () {
+        if ($("#ddlLienAction :selected").val() == $helper.enums.FilingAction.AmendmentParty
+            || $("#ddlLienAction :selected").val() == $helper.enums.FilingAction.Amendment) {
+
+            // and lets let getUCCActionType() method decide whether to show or hide the dropdown row "rowUCCActionType".
+            getUCCActionType(this);
+        } else {
+            $('#divLienActionType').hide();          
+        };
+    });
+
+
+    /*********************************************************/
+    // Get UCC Action Type-  done
+    /*********************************************************/
+    function getUCCActionType(obj) {
+        ActionType(obj);
+    }
+
+
+    ////////////////////////////////////////////////////////////
+    // Populate for UCC Action Type - done
+    ////////////////////////////////////////////////////////////
+    function ActionType(obj) {
+        var FilingActionId = $(obj).val() + '';
+        if (FilingActionId != "" && FilingActionId != "null") { // UCC Filing Action
+            PopulateUCCActionTypeListBox(FilingActionId, 'ddlLienActionType');
+        }
+        else {
+            ResetUCCActionTypeListBox();
+        }
+    }
+
+    function ResetUCCActionTypeListBox() {
+        var filingActionTypeSelect = $('#divLienActionType'), option = '';
+        $(filingActionTypeSelect).empty();
+
+        option += "<option value=''>-- Select --</option>";
+        filingActionTypeSelect.append(option);
+        filingActionTypeSelect.select = 0;
+    }
+
+    ////////////////////////////////////////////////////////////
+    // Populate UCC Action Type - done
+    ////////////////////////////////////////////////////////////
+    function PopulateUCCActionTypeListBox(uCCFilingTypeId, ElementName) {
+        $.ajax({
+            type: "POST",
+            url: '/UCCSearch/GetUCCActionTypes',
+            async: false,
+            data: {
+                UCCFilingActionId: uCCFilingTypeId
+            },
+            success: function (data) {
+                data = jQuery.parseJSON(data);
+                var actionTypeSelect = $("#" + ElementName), option = '';
+                $(actionTypeSelect).empty();
+                for (var i = 0; i < data.length; i++) {
+                    option += "<option value='" + data[i].Key + "'>" + data[i].Value + "</option>"
+                }
+                actionTypeSelect.append(option);
+                actionTypeSelect.select = 0;
+
+                //  the idea is, if the method gets value for the dropdown then show/hide it here.
+                // Note the first record is usually the "--Select--" option which a null.
+                if (data.length <= 1) {
+                    // lets hide this drop down since it has no values.
+                    $('#divLienActionType').hide();
+                }
+                else {
+                    // lets show this drop down since it has no values.
+                    $('#divLienActionType').show();
+                }
+            },
+            error: function (xhr) {
+                errorDialog('Error at UCCActionType :' + xhr.responseText);
+            }
+        });
+    }
+
+	// this function is used to validate page controls
+	function ValidatePage() {
+		if ($v.validate('tblMain'))
+		{
+			if (CompareTwoDates($('#UCCSearch_UCCSerach_txtFilingDateFrom').val(), $('#UCCSearch_UCCSerach_txtFilingDateTo').val())) {
+				if (CompareTwoDates($('#UCCSearch_UCCSerach_txtLapseDateFrom').val(), $('#UCCSearch_UCCSerach_txtLapseDateTo').val())) {
+					return true;
+				}
+				else return false;
+			}
+			else return false;
+		}
+		else return false;
+	}
+
+
+	function CheckValueEntered() {
+		var returnValue = false;
+		var searchType = "";
+		var inputs = $("#form_express-search input[type='text']");
+		var enteredFields = 0;
+
+		$.each(inputs, function (index, input) {
+			if (input.value != '' && enteredFields < 2) {
+				enteredFields += 1;
+				switch (input.id) {
+					case "WorkOrderSearch_WorkOrderSearch_txtBusinessID":
+						{
+							searchType = "BusinessID";
+						}
+						break;
+					case "WorkOrderSearch_WorkOrderSearch_txtSubmitterName":
+						{
+							searchType = "ClientName";
+						}
+						break;
+					case "WorkOrderSearch_WorkOrderSearch_txtBusinessName":
+						{
+							searchType = "BusinessName";
+						}
+						break;
+					case "WorkOrderSearch_WorkOrderSearch_txtWorkOrderNumber":
+						{
+							searchType = "WorkOrderNumber";
+						}
+						break;
+					case "WorkOrderSearch_WorkOrderSearch_txtTransactionNO":
+						{
+							searchType = "TransactionNo";
+						}
+						break;
+				}
+			}
+		});
+
+		if (searchType) {
+			switch (searchType) {
+				case "BusinessName":
+					{
+						var val = $.trim($('#WorkOrderSearch_WorkOrderSearch_txtBusinessName').val());
+						if (val) {
+							returnValue = true;
+						}
+						else {
+							errorDialog(errMsg.Valid_BusinessName);
+							$('#WorkOrderSearch_WorkOrderSearch_txtBusinessName').select();
+						}
+					}
+					break;
+				case "BusinessID":
+					{
+						var val = $('#WorkOrderSearch_WorkOrderSearch_txtBusinessID').val();
+						if (val)
+							returnValue = true;
+						else {
+							errorDialog(errMsg.Valid_BusinessID);
+							$('#WorkOrderSearch_WorkOrderSearch_txtBusinessID').select();
+						}
+					}
+					break;
+				case "ClientName":
+					{
+						var val = $('#WorkOrderSearch_WorkOrderSearch_txtSubmitterName').val();
+						if (val)
+							returnValue = true;
+						else {
+							errorDialog(errMsg.Valid_ClientName);
+							$('#WorkOrderSearch_WorkOrderSearch_txtSubmitterName').select();
+						}
+					}
+					break;
+				case "WorkOrderNumber":
+					{
+						var val = $('#WorkOrderSearch_WorkOrderSearch_txtWorkOrderNumber').val();
+						if (val)
+							returnValue = true;
+						else {
+							errorDialog(errMsg.Valid_WorkOrderNumber);
+							$('#WorkOrderSearch_WorkOrderSearch_txtWorkOrderNumber').select();
+						}
+					}
+					break;
+				case "TransactionNo":
+					{
+						var val = $('#WorkOrderSearch_WorkOrderSearch_txtTransactionNO').val();
+						if (val)
+							returnValue = true;
+						else {
+							errorDialog(errMsg.Valid_TransactionNo);
+							$('#WorkOrderSearch_WorkOrderSearch_txtTransactionNO').select();
+						}
+					}
+					break;
+			}
+		}
+		else {
+			errorDialog(errMsg.OptionForSearch);
+		}
+
+		$('#searchType').val(searchType);
+		return returnValue;
+	}
+</script>
+
+            </section>
+        </div>
+        <!-- Main Footer -->
+        <!--For Checking JavaScript Injection Check.-->
+        <label id="lblJavaScriptinjectiondisplay"></label>
+
+
+    </div>
+<script type="text/javascript">
+    $helper = function () {
+
+        var config = {
+            settings: {
+
+                //Account
+                Login: '/Account/Login',
+                ValidateToken: '/Account/ValidateToken',
+
+                CountryCode: 'USA',
+                StateCode: 'NY',
+                StateProject: 'New York',
+                TribalCountryCode: 'ATB',
+
+                //Utah Feature Flag
+                IsUtahSpecific: 'False' === 'True' ? true : false,
+
+                // Address Fields Shared View
+                GetCountiesByZipCode: '/Registration/GetCountiesByZipCode',
+                GetCityCountyListByZipCode: '/Registration/GetCityCountyListByZipCode',
+                GetCityCountyListByState: '/Registration/GetCityCountyListByState',
+                GetCityCountyListByZipCodeForNotary: '/Registration/GetCityCountyListByZipCodeForNotary',
+                GetCityCountyListByZipCodeForNotaryMailingAddress: '/Registration/GetCityCountyListByZipCodeForNotaryMailingAddress',
+                //For Delete Upload File
+                DeleteUploadFile: '/OnlineDocumentProcessingHelper/FilingInformationDeleteFile',
+            },
+            features: {
+                MultipleSignatures: 'False' === 'True' ? true : false,
+                ProfessionalClassificationSubtypes: 'False' === 'True' ? true : false,
+                DurationDate: 'False' === 'True' ? true : false,
+                CRAInWorkflowStep: 'False' === 'True' ? true : false,
+                UnregisteredEntity: 'False' === 'True' ? true : false,
+                ExternalLogin: 'False' === 'True' ? true : false,
+                UtahAgent: 'False' === 'True' ? true : false,
+                ConversionDomesticNonprofitValidation: 'False' === 'True' ? true : false,
+                DomesticationVisible: 'False' === 'True' ? true : false,
+                MergerVisible: 'False' === 'True' ? true : false,
+                UploadRequired:'False' === 'True' ? true : false
+            }
+        };
+
+        var enums = {
+            Actions: {
+                Save: 'Save',
+                Update: 'Update',
+                Delete: 'Delete',
+                Success: 'Success',
+                Error: 'Error',
+                Exception: 'Exception',
+                Next: "Next",
+                Warning: "Warning",
+                Duplicate: "Duplicate",
+            },
+            Weekdays: {
+                Sunday: 1,
+                Monday: 2,
+                Tuesday: 3,
+                Wednesday: 4,
+                Thursday: 5,
+                Friday: 6,
+                Saturday: 7
+            },
+            Locales: {
+                Countries: {
+                    USA: 'USA',
+                }
+            },
+            WorkOrderSource: {
+                Mail: '2',
+                WalkInOrExpressMail: '3',
+                Online: '4',
+                Fax: '5'
+            },
+            Source: {
+                Internal: '0',
+                External: '1',
+            },
+            TransactionTypes: {
+                ArticlesOfMergerNonQualified: '20712',
+                CertificateOfAmendmentSoleProprietor: '15218',
+                CertificateOfAmendmentGeneralPartnership: '15219',
+                CertificateOfMergerNonQualifiedGP: '16681',
+                CertificateOfMergerNonQualifiedLP: '16682',
+                ArticlesofMergerExistingLLC: '16641',
+                ArticlesofMergerNewLLC: '16640',
+                CertificateOfMergerExistingGP: '16870',
+                CertificateOfMergerNewGP: '16655',
+                CertificateOfMergerNewLP: '16679',
+                ArticlesOfMergerExistingForeignLLC: '16894',
+                RestatementofArticlesOfOrganization: '16957',
+                ArticlesOfMergerForeignFilingUnderLP: '16935',
+                AbandonMergerUnderLLC: '17002',
+                AbandonMergerUnderForProfitCorp: '17011',
+                RevocationOfDissolutionForFLNotForProfit: '17000',
+                RevocationOfDissolutionForFLForProfit: '17001',
+                ArticlesOfDomesticationFLProfit: '13787',
+                AnnualReportFloridaLP: '16586',
+                ApplicationForReinstatementFloridaLP: '18227',
+                ApplicationForReinstatementForeignLP: '18228',
+                ApplicationForReinstatementDomesticLLC: '20514',
+                ApplicationForReinstatementDomesticBusinessCorporation: '18214',
+                ForeignLPAmendmentRequiredFiling: '18231',
+                FederalTaxLienCertifiedCopyRequest: '18269',
+                JudgmentLienCertifiedCopyRequest: '18266',
+                TrademarkCertifiedCopyRequest: '18245',
+                CableFranchiseCertifiedCopyRequest: '18294',
+                ForeignNameRegistrationNoFeeUpdate: '18258',
+                AbandonInterestExchange: '18273',
+                DeclarationOfTrustREIT: '18388',
+                ArticlesOfAmendmentDomesticCorp: '16651',
+                ArticlesOfIncorporationDomesticCorp: '16529',
+                AritclesOfOrganizationFloridaLLC: '10223',
+                StatementOfConversionFCORP: '16905',
+                DomesticGeneralPartnershipAmendedStatementQualification: '20634',
+
+                // Someone may have forgotten to push this out. I added this because code expected it and was breaking and unable to play (David)
+                StatementWithdrawalFLLLCorp : '18244',
+                StatementWithdrawalForeignLLCorp : '18279',
+                StatementWithdrawalForeignProfitCorp : '18285',
+                StatementWithdrawalFLProfitCorp: '18288',
+                ArticlesofInterestExchangeFLLLC: '18171',
+                ArticlesofInterestExchangeFLProfitCorp: '17092',
+                FLLPAmendmentofForeignRegistration: '19496',
+                ArticlesOfAmendmentForeignNotForProfit: '16614',
+                DomesticLPCertificateOfLimitedPartnership: '10290',
+                DomesticLLLPCertificateOfLimitedPartnership: '18384',
+                LetterOfResignationDBA: '20724',
+                ArticlesOfMergerDomNonProfit: '20705',
+                AmendmentToCertificateOfAuthorityForeignProfit:'16622',
+
+            },
+            BusinessFilingTypes: {
+                AmendmenttoaForeignLimitedPartnership87A: '132',
+                ArticlesOfOrganization: '79',
+                AmendmenttoArticlesofOrganizationBeforeIssuanceofMemberInterest: '149',
+                GeneralPartnershipApplicationForReinstatement: '5437',
+                AmendmenttoaForeignLimitedPartnership88: '133',
+                AmendmenttoCertificateofBusinessTrust: '134',
+                CertificateofBusinessTrust: '2234',
+                RenewalofCertificateofRegistration: '5558',
+                AmendmenttoForeignLimitedLiabilityPartnership: '135',
+                AmendmenttoCertificateofAuthority: '5245',
+                AmendmenttoaLimitedLiabilityLimitedPartnership87A: '158',
+                AmendmenttoaLimitedLiabilityLimitedPartnership88: '4384',
+                AmendmentforRegistrationofaForeignLimitedLiabilityCompany: '105',
+                CertificateOfCorrection: '138',
+                ArticlesOfAmendment_ForeignRegistration: '105',
+                ArticlesofAmendmentFLNonProf: '5275',
+                OfficerStatement: '141',
+                OfficersStatement: '141',
+                StatementOfDissociationforGeneralPartner: '5211',
+                StatementOfAbandoment: '91',
+                StatementOfBankruptcy: '92',
+                StatementOfChange: '93',
+                StatementOfChange_Member_Manager: '94',
+                StatementOfDivision: '95',
+                StatementOfIneffectiveness: '96',
+                StatementOfQualification: '5217',
+                SuretyBond: '98',
+                SuretyBondCancellation: '99',
+                ApplicationForAuthority: '100',
+                ApplicationForRegistration: '101',
+                ApplicationForRenewalOfNameRegistration: '102',
+                ApplicationForUseOfIndistinguishableName2: '103',
+                ApplicationForWithdrawal: '104',
+                ArticlesOfAmendment_ForeignRegistration: '105',
+                ArticlesOfAmendmentToApplicationForAuthority: '106',
+                CancelForeignRegistration: '107',
+                CancellationOfRegisteredForeignCorporationName: '108',
+                ForeignStateAmendment: '109',
+                RegistrationOfForeignCorporationName: '110',
+                Reservation2: '1',
+                Reservation3CopyOf2: '113',
+                reservation4CopyOf2: '114',
+                AllStepWorkflow: '115',
+                CommercialRegisteredAgentRegistration: '4358',
+                AmendmentAfterFirstMeetingofDirectors: '211',
+                CommercialRegisteredAgentStatementofChange: '4359',
+                ResignationofRegisteredAgent: '4357',
+                CancellationofAppointmentofRegisteredAgentbyNonFilingDomesticEntities: '4371',
+                CertificateofAcceptancebyRegisteredAgent: '3235',
+                CommercialRegisteredAgentTerminationStatement: '4360',
+                NoncommercialRegisteredAgentStatementofChange: '4361',
+                RepresentedEntityStatementofChange: '4362',
+                RegisteredAgentListingRegistration: '4363',
+                RegisteredAgentListingAmendment: '4364',
+                AppointmentofRegisteredAgent: '4365',
+                AppointmentofRegisteredAgentbyNonqualifiedForeignEntities: '4366',
+                CancellationofAppointmentofRegisteredAgentbyNonqualifiedForeignEntities: '4372',
+                AppointmentofRegisteredAgentbyNonresidentGuardianofAdult: '4373',
+                AbandonmentofConversion: '1',
+                AbandonmentofDomestication: '2',
+                AbandonmentofMerger: '5375',
+                AbandonmentofShareExchange: '4',
+                AdministrativeDissolution: '5',
+                Amendment: '6',
+                ArticlesofMutualBankConversion: '18',
+                AssumedName: '19',
+                AssumedNameCancellation: '20',
+                BusinessEntityReport: '21',
+                BusinessSummary: '22',
+                CertificatePursuanttoNRS78209: '204',
+                Cancellation: '23',
+                CertificateOfForeignLP: '5219',
+                CertificateOfLimitedLiabilityLimitedPartnership: '5495',
+                CertificateAssumedTrueNameDBA: '5496',
+                RenewalOfCertificateOfAssumedTrueName: '5554',
+                CertificateofDissolution: '26',
+                CertificateofExistence: '27',
+                CertificateofFact: '28',
+                CertifiedCopiesRequest: '30',
+                CharterSurrender_Conversion: '33',
+                CharterSurrender_Domestication: '34',
+                Consolidation: '35',
+                Conversion: '3274',
+                ArticlesofDomestication: '3280',
+                ArticlesOfDomesticationCorpAndNonprofit: '5552',
+                Correction: '138',
+                Dissolution: '5163',
+                Domestication: '40',
+                DueandDiligentSearch: '41',
+                Formation: '42',
+                RAChange: '57',
+                CommercialRegisteredAgentRegistration: '4358',
+                CommercialRegisteredAgentStatementofChange: '4359',
+                ResignationofRegisteredAgent: '4357',
+                CancellationofAppointmentofRegisteredAgentbyNonFilingDomesticEntities: '4371',
+                CertificateofAcceptancebyRegisteredAgent: '3235',
+                CommercialRegisteredAgentTerminationStatement: '4360',
+                NoncommercialRegisteredAgentStatementofChange: '4361',
+                RepresentedEntityStatementofChange: '4362',
+                RegisteredAgentListingRegistration: '4363',
+                RegisteredAgentListingAmendment: '4364',
+                AppointmentofRegisteredAgentbyNonFilingDomesticEntities: '4365',
+                AppointmentofRegisteredAgentbyNonqualifiedForeignEntities: '4366',
+                CancellationofAppointmentofRegisteredAgentbyNonqualifiedForeignEntities: '4372',
+                AppointmentofRegisteredAgentbyNonresidentGuardianofAdult: '4373',
+                InitialList: '3277',
+                AmendedList: '3278',
+                AnnualList: '3279',
+                RegistrationLimitedLiabilityLimitedPartnership87A: '3291',
+                RegistrationLimitedLiabilityLimitedPartnership88: '3292',
+                ForeignLimitedLiabilitPartnership: '145',
+                ForeignQualification: '130',
+                LetterofResignation: '5494',
+                ForeignProfitQualification: '5243',
+                ForeignNonProfitQualification: '5240',
+                ForeignNonprofitNRS80: '4376',
+                ForeignBusinessTrust: '131',
+                RegistrationForeignLimitedPartnership87A: '146',
+                RegistrationForeignLimitedPartnership88: '147',
+                ApplicationforForeignLimitedLiabilityCompanyRegistration: '140',
+                ForeignLimitedLiabilityLimitedPartnership87A: '143',
+                ForeignLimitedLiabilityLimitedPartnership88: '144',
+                ApplicationforRegistrationofCorporateName: '5525',
+                ApplicationforRegistrationofCompanyPartners: '5526',
+                RegistrationForeignLLC: '148',
+                GeneralPartnershipRenewal: '3261',
+                MergerBusinessfilingType: '3281',
+                ExchangeEntity: '3282',
+                StatementPartnershipAuthority: '125',
+                StatementOfQualification: '5217',
+                CancellationOfPartnershipAuthority: '4355',
+                RegistrationLimitedPartnership88: '128',
+                GeneralPartnershipRenewal: '3261',
+                GeneralPartnershipRegistration: '3258',
+                DAORegistration: '5566',
+                GeneralPartnershipRegistrationRequiredFiling: '5280',
+                AmendmenttoPartnershipRegistration: '5242',
+                ArticlesOfCorrection: '5472',
+                OtherNT7BusinessLicenseRegistration: '3267',
+                SoleProprietorRenewal: '3257',
+                SoleProprietorRegistration: '3251',
+                OtherNT7BusinessLicenseRenewal: '3269',
+                CertificateofAmendmentSoleProprietorandGeneralPartnership: '4390',
+                CertificateofAmendmentNT7BusinessLicenseOther: '3275',
+                CancellationStatementSoleProprietorGeneralPartnership: '4389',
+                CancellationStatementNT7BusinessLicenseOther: '4388',
+                MiscellaneousNameReservation: '4354',
+                RegisteredAgentChangeByRegisteredAgent: '5486',
+                AmendmentAfterFirstMeetingofDirectors: '211',
+                AmendmentLimitedPartnership88: '151',
+                AmendmentBeforeFirstMeetingofDirectors: '156',
+                TerminationofAmendmentBeforeIssuanceofStock: '160',
+                TerminationofAmendmentforaLimitedLiabilityCompany: '162',
+                AmendmentBeforeIssuanceofStock: '199',
+                ApplicationofRevival: '3268',
+                CertificateofReinstatement: '3276',
+                NT7BusinessLicenseOther: '3267',
+                AmendmentLimitedPartnership88: '151',
+                AmendmentLimitedPartnership87A: '150',
+                FormtoAccompanyMiscellaneousFilingsAmendment: '5139',
+                CharitableSolicitationRegistrationStatement: '4305',
+                ExemptionFromCharitableSolicitationStatement: '4353',
+                AmendmentLimitedLiabilityLimitedPartnership87A: '4404',
+                AmendedandRestatedArticles: '196',
+                StatementofAlternateDueDate: '3239',
+                AmendmentAfterIssuanceofStock: '203',
+                AmendedModifiedNameResolution: '3263',
+                AmendmenttoaLimitedLiabilityLimitedPartnership87A: '4394',
+                AmendmenttoaLimitedLiabilityLimitedPartnership88: '4384',
+                RegisteredAgentListingRegistration: '4363',
+                ArticlesOfIncorporation_Nonprofit: '77',
+                ArticlesOfIncorporation_ForProfit: '5165',
+                CertificateofChangeofAddressoftheLimitedPartnershipsRecordsOffice: '169',
+                CertificateofChangeofPrincipalOffice: '137',
+                CharitableSolicitationRegistrationStatement: '4305',
+                ExemptionFromCharitableSolicitationStatement: '4353',
+                AmendmenttoArticlesofOrganization: '152',
+                AmendmentForProfit:'5500',
+                RestatedArticles: '194',
+                OnlineCertificateofAmendmentLimtedPartnership:'5532',
+                StatementPartnershipAuthority: '125',
+                CertificateofResignation: '172',
+                CertificateofDesignation: '4392',
+                AmendedCertificationofStockDesignationAfterIssuanceofClassSeries: '209',
+                AmendedCertificationofStockDesignationBeforeIssuanceofClassSeries: '206',
+                NoticeofDissolution: '5155',
+                StatementOfAuthority: '5158',
+                AmendmentOfAuthority: '5160',
+                StatementOfTermination: '5162',
+                DissociationorResignationofMemberorManager: '5156',
+                RevocationOfDissolution: '5172',
+                CertificateOfLimitedPartnership: '127',
+                StatementofChangeofRA: '5183',
+                AmendmentOfAuthority: '5160',
+                StatementofChangeofRAForeignLLC: '5171',
+                ApplicationforCertificateofAuthorityFiling: '5498',
+                DesignationOfAgentRAChange: '5492',
+                LCAArticlesOfOrganization: '5497',
+                CorporationArticlesofTransfer: '5519',
+                ArticlesofTransfer: '5514',
+
+
+                StatementofRegisteredAgentResignation: '4357',
+                StatementofRegisteredAgentResignationForeignLLC: '5189',
+                StatementofRegisteredAgentResignationFloridaLP: '5208',
+                StatementofRegisteredAgentResignationForeignLP: '5210',
+                CertificateofAmendmenttoLimitedPartnership: '150',
+                StatementofRAResignationFloridaProfitCorporation: '5220',
+                StatementofRAResignationFloridaNotProfitCorporation: '5222',
+                StatementofRAResignationForeignProfitCorporation: '5223',
+                StatementofRAResignationForeignNotProfitCorporation: '5224',
+                AnnualReport: '5199',
+                AnnualReportGP: '5241',
+                AnnualReportAssumedNameDBA: '5515',
+                AnnualReportBusinessTrust: '5516',
+                AmendedAnnualReport: '5200',
+                AmmendedAnnualReport_FloridaLP: '5235',
+                AnnualReport_ForeignLP: '5234',
+                AmemdedAnnualReport_ForeignLP: '5236',
+                AmendmentOfForeignLLC: '5227',
+                AnnualReport_GeneralPartnership_LLP: '5241',
+                ForeignProfitQualificationAmendment: '5253',
+                NoticeofDissolutionLP: '5244',
+                ForeignLimitedPartnerShipAmendment: '5272',
+                FloridaNotProfitAmendment: '5275',
+                NoticeofWithdrawalofCertificateofAuthority: '5255',
+                StatementOfDissociationForRegisteredPartnershipGeneralPartnership: '5261',
+                CertificateOfMergerNew: '5277',
+                ArticlesOfMergerNew: '5260',
+                ArticlesOfMergerNonQualified: '5328',
+                CertificateOfMergerNonQualified: '5329',
+                AmendedAndRestatedArticlesOfIncorporation: '5319',
+                RestatedArticlesOfIncorporation: '5356',
+                AmendedAndRestatedArticlesOfOrganization: '5332',
+                AmendedAndRestatedArticlesOfFloridaLimitedPartnership: '5345',
+                ApplicationForCertificateFranchiseAuthority: '5349',
+                RenewalofcertificateofFranchiseAuthority: '5451',
+                RestatedCertificateOfLimitedPartnership: '5357',
+                ArticlesOfConversionForeignLLC: '5346',
+                RestatementofArticlesOfOrganization: '5350',
+                AnnualReportWithOutChanges: '5364',
+                StatementOfDenial: '3260',
+                StatementofDissolutionGeneralPartnership: '5273',
+                RegisteredGPStatementofPartnershipAuthorization: '5270',
+                CertificateofConversion: '5336',
+                FictitiousNameCancellationAndReregistration: '5371',
+                CancellationofPartnershipRegistration: '5338',
+                StatementofDissolutionGeneralPartnership: '5273',
+                DesignationOfAgent: '5387',
+                ApplicationForReinstatement: '5437',
+                GenericApplicationForReinstatement: '5521',
+                NoChargeUpdate : '5468',
+                CableFranchiseApplicationAmendCertificate: '5476',
+                StatementOfCorrection: '5474',
+                ArticlesOfCorrection: '5472',
+                ArticlesOfInterestExchange: '5429',
+                AnnualReportWithOutChangesForBusinessTrust: '5501',
+                AnnualReportWithOutChangesForAssumedNameDBA: '5502',
+                AnnualReportWithOutChangesForGP: '5503',
+                CertificateOfLimitedLiabiltiyPartnership: '5493',
+                OnlineDomesticLLLPAmendment: '5523',
+                OnlineDomesticLPAmendment: '5532',
+                AmendmentofForeignRegistrationFLLP: '5530',
+                AmendmenttoStatementofQualificationLLP: '5533',
+                CRAChanges: '5522',
+                AmendedCertificateOfAssumedName: '5529',
+                AmendedStatementQualification: '5527',
+                TransferofOwnerShipDBA: '5517',
+                ArticlesOfMergerExisting: '5262',
+                AmendmenttoCorporationSole: '153'
+            },
+            MarkFilingTypes: {
+                MarkRegistration: '1',
+                MarkRenewal: '2',
+                MarkAssignment: '4',
+                ChangeofOwnerName: '12',
+            },
+            RegisterAgentTypes: {
+                CommercialRegisteredAgent: '1',
+                NonCommercialRegisteredAgent: '2',
+                RepresentedEntity: '3'
+            },
+            BusinessTypeModel: {
+                Conversion: 'Conversion',
+                Listing: 'Listing',
+                RenewalNT7: 'Renewal NT7',
+                Amendment: 'Amendment',
+                Mergers: 'Mergers',
+                SoleorPartnershipRenewal: 'SoleorPartnershipRenewal',
+                OtherNT7Renewal: 'OtherNT7Renewal',
+                DomesticAmendment: 'Domestic Amendment',
+                ForeignAmendment: 'Foreign Amendment',
+                AnnualRenewal: 'AnnualRenewal',
+                AmendmentRenewal: 'AmendmentRenewal',
+                SolePropietor: 'SolePropietor',
+                Exchanges: 'Exchanges',
+                DomesticDissolution: 'DomesticDissolution',
+            },
+            agentStatus: {
+                Inactive: '0',
+                Resigned: '0'
+            },
+            LPDesignation: {
+                LP: 'Limited Partnership',
+                LLLP: 'Limited Liability Limited Partnership'
+            },
+            filingCategory: {
+                Business: '1',
+                UCC: '2',
+                Trademarks: '3',
+                Notary: '4',
+                Authentication: '5'
+            },
+            submissionmeets: {
+                Days: 90
+            },
+            RegisteredEntities: {
+                BusinessCorporation: '1',
+                NonprofitCorporation: '2',
+                LimitedLiabilityCompany: '3',
+                LimitedLiabilityPartnership: '4',
+                LimitedPartnership: '5',
+                DecentralizedAutonomousOrganization: '6',
+                LimitedCooperativeAssociation: '7',
+                CorporationSole: '8'
+            },
+            BusinessType: {
+                ForeignLimitedLLP87A: '10157',
+                ForeignLimitedPartnership88: '10164',
+                ForeignNonprofitCorporations: '10161',
+                DomesticNonProfitCorporation: '10',
+                ForeignCorporation: '10160',
+                ForeignBusinessTrust: '10120',
+                ForeignLimitedPartnership87A: '10163',
+                ForeignLimitedLiabilityCompany: '19',
+                ForeignLimitedLiabilityLimitedPartnership87A: '10157',
+                ForeignLimitedLiabilityLimitedPartnership88: '10158',
+                ForeignLimitedLiabilityPartnership: '10290',
+                ForeignNonProfitCorporation: '10161',
+                DomesticBusinessTrust: '10105',
+                DomesticNonprofitCooperativeCorporationWithStock: '10168',
+                DomesticNonprofitCooperativeCorporationWithoutStock: '10167',
+                DomesticLLC: '7',
+                DomesticGP: '10209',
+                DomesticCorporationSole: '10109',
+                DomesticProfessionalLLC: '10115',
+                DomesticLimitedLiabilityLimitedPartnership87A: '10186',
+                DomesticLimitedLiabilityLimitedPartnership88: '10187',
+                DomesticProfessionalCorporation: '36',
+                DomesticLimitedPartnership87A: '10170',
+                DomesticLimitedPartnership88: '10171',
+                NT7BusinessLicenseGeneralPartnership: '10209',
+                NT7BusinessLicenseOther: '10210',
+                NT7BusinessLicenseSoleProprietor: '10208',
+                CourtappointedNonresidentGuardianofAdult: '10229',
+                DomesticProfessionalBenefitCorp: '36',
+                DomesticCorporation: '10104',
+                DomesticBusinessTrust: '10105',
+                DomesticCloseCorp: '10106',
+                DomesticProfessionalLLC: '10115',
+                DomesticCooperativeAssociation: '10166',
+                DomesticLimitedLiabilityPartnership: '10184',
+                FloridaLimitedPartnership: '10170',
+                ForeignLimitedPartnership: '10262',
+                DomesticLimitedPartnership: '10170',
+                DomesticLimitedLiabilityLimitedPartnership: '10186',
+                FloridaPartnership: '10209',
+                ForeignProfessional: '23',
+                ForeignProfLimitedLiabilityCompany: '10218',
+                ForeignCorporationSole: '10219',
+                DomesticCorporationSole: '10109',
+                ForeignDecentralizedAutonomousOrganization: '10314',
+                ForeignLimitedPartnershipNew: '10262',
+                DomesticDecentralizedAutonomousOrganization: '10312',
+
+                ForeignLimitedLiabilityPartnership87: '10231',
+                ForeignCloseCorporation: '10232',
+                ForeignCooperativeAssociation: '10233',
+                ForeignCooperative: '10282',
+                LimitedAgriculturalAssociation: '10285',
+                ForeignEntitiesNotRequiredtoRegisterinNevada: '10224',
+                AddNonQualified: '10244',
+                DomesticNonprofit: '10',
+                DomesticProfessionalAssociation: '10154',
+                FloridaProfessionalLLC: '10252',
+                FloridaNonprofitCorporation: '10',
+                GeneralPartnership: '10209',
+                NonQualifiedEntity: '10269',
+                ForeignLLC: '19',
+                CableFranchise: '10275',
+                NameReservation: '10226',
+                ForeignNameRegistration: '10268',
+                ForeignNameRegistrationPartnership: '10293',
+                FloridaCooperative: '10281',
+                AssumedNameDBA: '10310',
+                DomesticLimitedCooperativeAssociation: '10301',
+                ForeignLimitedCooperativeAssociation: '10292',
+                CommercialRegisteredAgent: '10205',
+                ForeignLimitedLiabilityLimitedPartnership: '10291',
+                RealEstateInvestmentTrust: '10311',
+            },
+             StatusTypes: {
+                Active: '1',
+                InActive: '3',
+                Pending: '20',
+            },
+            Workflows: {
+                AmendmentSecuredPartyChange: '150',
+                AmendmentSecuredPartyAdd: '149',
+                AmendmentDebtorDelete: '148',
+                AmendmentDebtorChange: '147',
+                AmendmentDebtorAdd: '146',
+                UCC3Termination: '144',
+                AmendmentSecuredPartyChange2002: '8065',
+                AmendmentSecuredPartyAdd2002: '8064',
+                AmendmentDebtorDelete2002: '8063',
+                AmendmentDebtorChange2002: '8062',
+                AmendmentDebtorAdd2002: '8061',
+                UCC3Termination2002: '8059',
+            },
+            RegisteredAgentDisplayTypes: {
+                Entity: 'Entity',
+                Individual: 'Individual',
+                TitleWithinEntity: 'Title Within The Entity',
+                UnregisteredEntity: 'Unregistered Entity'
+            },
+            principalTitle: {
+                BenefitDirector: '1010',
+                BenefitOfficer: '1011',
+                Director: '4',
+                Trustee: '5',
+                Officers: '1001',
+            },
+            StockFee: {
+                InitialListFlatFee: parseFloat('150.00').toFixed(2),
+            },
+            BusinessClassificationType: {
+                LLC: '1',
+                PLLC: '2',
+                GP: '3',
+                LLP: '4',
+                CorporationForProfit: '5',
+                ProfessionalCorporationForProfit: '6',
+                BenefitCorporationForProfit: '7',
+                ProfessionalBenefitCorporationForProfit: '8',
+                SocialPurposeCorporationForProfit: '9',
+                ProfessionalSocialPurposeCorporationForProfit : '10',
+                LimitedPartnership: '11',
+                LimitedLiabilityLimitedPartnership: '12',
+                ProfessionalCorporation: '15',
+                TribalProfessionalServicesCompany: '88',
+                ForeignPLLC: '82',
+                PublicBenefit: '16',
+                ProfessionalBenefit: '17',
+                SocialPurpose: '18',
+                ProfessionalSocialPurpose: '19',
+                AlienBusiness: '28',
+                FloridaDrugCosmeticsActPermittee: '29',
+                DesignationOfAgentFinancialInstitution: '30',
+                NonresidentRestrictedUsePesticidesLicensee: '31',
+                TerminalFacilityVessel: '32',
+                TelehealthProvider: '33',
+                DesignationOfAgentOther: '34',
+                NonProfitRegistered: '40',
+                TribalForeignLimitedPartnership: '79',
+            },
+            BusinessTypeDescription: {
+                FictitiousName: 'Fictitious Name',
+                ForeignNameRegistration: 'Foreign Name Registration',
+                NameReservation: 'Name Reservation',
+                CableFranchise: 'Cable Franchise'
+            },
+            ServiceTypes: {
+                CableFranchiseCertifiedCopy: '96',
+                JudgmentLienCertifiedCopy: '79',
+                JudgmentLienDocumentImage: '81',
+                FederalTaxLienCertifiedCopy: '78',
+                FederalTaxLienDocumentImage: '80',
+                TrademarkCertifiedCopyRequest: '75',
+                TrademarkCertificateRequest: '84'
+            },
+            FEINStatus: {
+                Received: '1',
+                AppliedFor: '2',
+                NotApplicable: '3'
+            },
+            LienType: {
+                FederalTaxLien: '2',
+                JudgementLien: '6',
+                UCCLien: '1',
+            },
+            LienFilingType: {
+                UCCInitialFinancingStatement: '2',
+                UCCManufacturedHousing: '14',
+                UCCPublicFinancing: '15',
+                UCCTransmittingUtility: '16',
+                UCC3Termination: '17',
+                UCC3DebtorAdd: '19',
+                UCC3SecuredPartyAdd: '23',
+                UCC3SecuredPartyDelete: '25',
+                UCC3SecuredPartyChange: '24',
+                UCC3AmendmentCollateralAdd: '26',
+                UCC3AmendmentCollateralDelete: '58',
+                UCC3AmendmentCollateralRestate: '59',
+
+                UCCInitialFinancingStatement2002: '2160',
+                UCCManufacturedHousing2002: '2136',
+                UCCPublicFinancing2002: '2137',
+                UCCTransmittingUtility2002: '2138',
+                UCC3Termination2002: '2158',
+                UCC3DebtorAdd2002: '2142',
+                UCC3SecuredPartyAdd2002: '2145',
+                UCC3SecuredPartyDelete2002: '2147',
+                UCC3SecuredPartyChange2002: '2146',
+                UCC3AmendmentCollateralAdd2002: '2141',
+                UCC3AmendmentCollateralDelete2002: '2139',
+                UCC3AmendmentCollateralRestate2002: '2140',
+            },
+            BusinessStatusDetailDescription: {
+                Pending: 'Pending'
+            }
+        };
+
+        var unlapsedLienFilings = [
+            enums.LienFilingType.UCC3SecuredPartyAdd,
+            enums.LienFilingType.UCC3SecuredPartyDelete,
+            enums.LienFilingType.UCC3SecuredPartyChange,
+            enums.LienFilingType.UCC3AmendmentCollateralAdd,
+            enums.LienFilingType.UCC3AmendmentCollateralDelete,
+            enums.LienFilingType.UCC3AmendmentCollateralRestate,
+            enums.LienFilingType.UCC3SecuredPartyAdd2002,
+            enums.LienFilingType.UCC3SecuredPartyDelete2002,
+            enums.LienFilingType.UCC3SecuredPartyChange2002,
+            enums.LienFilingType.UCC3AmendmentCollateralAdd2002,
+            enums.LienFilingType.UCC3AmendmentCollateralDelete2002,
+            enums.LienFilingType.UCC3AmendmentCollateralRestate2002
+        ];
+
+
+        return {
+            config: config
+            , enums: enums
+            , unlapsedLienFilings: unlapsedLienFilings
+        };
+    }();
+</script>
+
+
+</body>
+</html>
+
+
+<script>
+    var useUtahColors = false;
+    if (useUtahColors === "true" || useUtahColors === true || useUtahColors) {
+        document.addEventListener("DOMContentLoaded", applyButtonStyles);
+        function applyButtonStyles() {
+            document.querySelectorAll(".button").forEach(function (el) {
+
+                let text = "";
+                if (el.tagName === "INPUT") {
+                    text = el.value?.trim().toLowerCase();
+                } else {
+                    text = el.innerText?.trim().toLowerCase();
+                }
+                if (text === "back" || text === "reset" || text === "clear" || text === "cancel" || text === "restart") {
+                    el.style.background = "#2E6082";
+                }
+                else {
+                    el.style.background = "#FD751C";
+                }
+
+            });
+        }
+        const observer = new MutationObserver(() => applyButtonStyles());
+        observer.observe(document.body, { childList: true, subtree: true });
+    }
+</script>
+
+<!--Script For Checking JavaScript Injection Check.-->
+<script>
+    $(document).ready(function ()
+    {
+        $("[type = text]").on("blur", function () {
+            var message = $(this).val();
+            var encodedMsg = $('<div />').text(message).html();
+
+            if (message.indexOf("<script>") != -1) {
+                $(this).val('');//Making Empty Entire Text if we writen <script> tag.
+            }
+
+        });
+
+        $("textarea").on("blur", function () {
+            var message = $(this).val();
+            var encodedMsg = $('<div />').text(message).html();
+
+            if (message.indexOf("<script>") != -1) {
+                $(this).val('');//Making Empty Entire Text if we writen <script> tag.
+            }
+
+        });
+    });
+</script>
